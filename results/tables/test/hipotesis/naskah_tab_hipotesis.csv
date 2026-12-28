@@ -1,0 +1,9 @@
+dataset,hipotesis,A,B,0.1,0.3,0.5,diterima
+opentable,H1,B1,B0,tidak,tidak,tidak,tidak
+opentable,H1,Usulan,B2,tidak,tidak,ya,tidak
+opentable,H2,Usulan,B1,ya,ya,ya,ya
+opentable,H3,Usulan,B0,ya,ya,tidak,ya
+itmrec,H1,B1,B0,tidak,tidak,tidak,tidak
+itmrec,H1,Usulan,B2,tidak,tidak,tidak,tidak
+itmrec,H2,Usulan,B1,ya,ya,ya,ya
+itmrec,H3,Usulan,B0,ya,ya,ya,ya

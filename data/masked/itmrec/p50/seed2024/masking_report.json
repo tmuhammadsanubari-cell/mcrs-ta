@@ -1,0 +1,13 @@
+{
+  "p_miss": 0.5,
+  "n_rows": 4796,
+  "sc_per_criterion": {
+    "App": 0.5066722268557131,
+    "Data": 0.49687239366138447,
+    "Ease": 0.4881150959132611
+  },
+  "partial_rows_realized": 0.8746872393661385,
+  "partial_rows_expected": 0.875,
+  "all_missing_rows": 574,
+  "all_missing_share": 0.11968306922435362
+}

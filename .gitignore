@@ -1,0 +1,16 @@
+# Virtual environment dan cache Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Dataset: jangan di-commit bila syarat pakainya melarang redistribusi.
+# Hapus dua baris di bawah kalau dataset boleh disimpan di GitHub.
+data/raw/*
+!data/raw/.gitkeep
+
+# Notebook coretan pribadi untuk mengecek dataset, tidak ikut repo
+cek.ipynb
+
+# Model tersimpan (simpan-model): besar dan bisa dibuat ulang dari run val + config
+results/models/

@@ -1,0 +1,16 @@
+ukuran,opentable,itmrec
+ulasan,6366.0,4796.0
+pengguna,1309.0,454.0
+item,91.0,70.0
+kriteria (k),4.0,3.0
+S_ui (%),94.66,84.91
+pasangan duplikat,0.0,0.0
+ulasan/pengguna: rata-rata,4.86,10.56
+ulasan/pengguna: median,2.0,9.0
+ulasan/pengguna: min,1.0,3.0
+ulasan/pengguna: maks,91.0,46.0
+% pengguna dengan 1 ulasan,36.9,0.0
+ulasan/item: rata-rata,69.96,68.51
+ulasan/item: median,70.0,54.5
+ulasan/item: min,8.0,27.0
+ulasan/item: maks,160.0,203.0

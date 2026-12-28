@@ -1,0 +1,396 @@
+{
+  "meta": {
+    "dataset": "opentable",
+    "p_miss": 0.3,
+    "seed": 123,
+    "config": "B0",
+    "spec": {
+      "imputation": "rnb",
+      "aggregation": "mean"
+    },
+    "stage": "test",
+    "criteria": [
+      "Food",
+      "Service",
+      "Ambience",
+      "Value"
+    ],
+    "created": "2026-12-12T11:49:41",
+    "source": "model tersimpan (simpan-model), tanpa training ulang",
+    "model_file": "opentable_p30_seed123_B0_model.joblib",
+    "model_created": "2026-12-11T20:24:18",
+    "val_run": "opentable_p30_seed123_B0_val",
+    "versions": {
+      "python": "3.13.16",
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "scikit-surprise": "1.1.5"
+    },
+    "model_versions": {
+      "python": "3.13.16",
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "scikit-surprise": "1.1.5"
+    },
+    "rnb_settings": {
+      "alpha": 1.0,
+      "theta_grid": [
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9
+      ],
+      "fallback": "mean_rounded",
+      "order_rule": "corr_overall"
+    },
+    "rsvd_settings": {
+      "n_epochs": 20,
+      "biased": true,
+      "grid": {
+        "n_factors": [
+          20,
+          50,
+          100
+        ],
+        "lr_all": [
+          0.005,
+          0.01
+        ],
+        "reg_all": [
+          0.02,
+          0.05,
+          0.1
+        ]
+      }
+    },
+    "rf_settings": null
+  },
+  "criteria_order": [
+    "Food",
+    "Value",
+    "Service",
+    "Ambience"
+  ],
+  "order_scores": {
+    "Food": 0.7964181314852338,
+    "Service": 0.7547113343577145,
+    "Ambience": 0.6926361076290876,
+    "Value": 0.758409676606689
+  },
+  "theta": null,
+  "theta_table": null,
+  "rsvd": {
+    "best_params": {
+      "Food": {
+        "lr_all": 0.005,
+        "n_factors": 100,
+        "reg_all": 0.02
+      },
+      "Service": {
+        "lr_all": 0.005,
+        "n_factors": 100,
+        "reg_all": 0.02
+      },
+      "Ambience": {
+        "lr_all": 0.005,
+        "n_factors": 50,
+        "reg_all": 0.1
+      },
+      "Value": {
+        "lr_all": 0.005,
+        "n_factors": 50,
+        "reg_all": 0.05
+      }
+    },
+    "tuning": null
+  },
+  "rf": null,
+  "metrics": {
+    "imputation": {
+      "val": {
+        "mae": 0.34655172413793106,
+        "n_cells": 1160,
+        "per_criterion": {
+          "Food": 0.24149659863945577,
+          "Service": 0.41935483870967744,
+          "Ambience": 0.3432343234323432,
+          "Value": 0.3873239436619718
+        },
+        "by_position": {
+          "1": {
+            "criterion": "Food",
+            "mae": 0.24149659863945577,
+            "n": 294
+          },
+          "2": {
+            "criterion": "Value",
+            "mae": 0.3873239436619718,
+            "n": 284
+          },
+          "3": {
+            "criterion": "Service",
+            "mae": 0.41935483870967744,
+            "n": 279
+          },
+          "4": {
+            "criterion": "Ambience",
+            "mae": 0.3432343234323432,
+            "n": 303
+          }
+        },
+        "acceptance": {
+          "Food": {
+            "accept_rate": 1.0,
+            "mae_accepted": 0.24149659863945577,
+            "mae_fallback": null,
+            "n_accepted": 294,
+            "n_fallback": 0
+          },
+          "Value": {
+            "accept_rate": 1.0,
+            "mae_accepted": 0.3873239436619718,
+            "mae_fallback": null,
+            "n_accepted": 284,
+            "n_fallback": 0
+          },
+          "Service": {
+            "accept_rate": 1.0,
+            "mae_accepted": 0.41935483870967744,
+            "mae_fallback": null,
+            "n_accepted": 279,
+            "n_fallback": 0
+          },
+          "Ambience": {
+            "accept_rate": 1.0,
+            "mae_accepted": 0.3432343234323432,
+            "mae_fallback": null,
+            "n_accepted": 303,
+            "n_fallback": 0
+          }
+        }
+      },
+      "test": {
+        "mae": 0.344559585492228,
+        "n_cells": 1158,
+        "per_criterion": {
+          "Food": 0.23024054982817868,
+          "Service": 0.4334470989761092,
+          "Ambience": 0.4028776978417266,
+          "Value": 0.3141891891891892
+        },
+        "by_position": {
+          "1": {
+            "criterion": "Food",
+            "mae": 0.23024054982817868,
+            "n": 291
+          },
+          "2": {
+            "criterion": "Value",
+            "mae": 0.3141891891891892,
+            "n": 296
+          },
+          "3": {
+            "criterion": "Service",
+            "mae": 0.4334470989761092,
+            "n": 293
+          },
+          "4": {
+            "criterion": "Ambience",
+            "mae": 0.4028776978417266,
+            "n": 278
+          }
+        },
+        "acceptance": {
+          "Food": {
+            "accept_rate": 1.0,
+            "mae_accepted": 0.23024054982817868,
+            "mae_fallback": null,
+            "n_accepted": 291,
+            "n_fallback": 0
+          },
+          "Value": {
+            "accept_rate": 1.0,
+            "mae_accepted": 0.3141891891891892,
+            "mae_fallback": null,
+            "n_accepted": 296,
+            "n_fallback": 0
+          },
+          "Service": {
+            "accept_rate": 1.0,
+            "mae_accepted": 0.4334470989761092,
+            "mae_fallback": null,
+            "n_accepted": 293,
+            "n_fallback": 0
+          },
+          "Ambience": {
+            "accept_rate": 1.0,
+            "mae_accepted": 0.4028776978417266,
+            "mae_fallback": null,
+            "n_accepted": 278,
+            "n_fallback": 0
+          }
+        }
+      }
+    },
+    "criteria": {
+      "val": {
+        "Food": {
+          "mae": 0.6937766305226818
+        },
+        "Service": {
+          "mae": 0.7337836553848758
+        },
+        "Ambience": {
+          "mae": 0.676237500546256
+        },
+        "Value": {
+          "mae": 0.7446028612814903
+        }
+      },
+      "test": {
+        "Food": {
+          "mae": 0.6827799552832886,
+          "mae_known": 0.6762292245876902,
+          "mae_unknown": 0.7516020898201773
+        },
+        "Service": {
+          "mae": 0.789920013609639,
+          "mae_known": 0.7889186814022192,
+          "mae_unknown": 0.8004400339092794
+        },
+        "Ambience": {
+          "mae": 0.686995229709072,
+          "mae_known": 0.680715493709293,
+          "mae_unknown": 0.7529702874416901
+        },
+        "Value": {
+          "mae": 0.7527381840317605,
+          "mae_known": 0.7540468323161049,
+          "mae_unknown": 0.7389894936227431
+        },
+        "_share_unknown_pairs": 0.08691099476439791
+      }
+    },
+    "overall": {
+      "val": {
+        "mae": 0.7325254707415546,
+        "mae_class": 0.724607329842932,
+        "macro_f1": 0.1706748936395106,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            1,
+            12,
+            4
+          ],
+          [
+            0,
+            0,
+            4,
+            33,
+            9
+          ],
+          [
+            0,
+            0,
+            1,
+            77,
+            18
+          ],
+          [
+            0,
+            0,
+            2,
+            135,
+            52
+          ],
+          [
+            0,
+            0,
+            0,
+            374,
+            233
+          ]
+        ],
+        "labels": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "binary_macro_f1_t3": 0.48294531672983215,
+        "binary_macro_f1_kelas_t3": 0.48294531672983215,
+        "binary_macro_f1_t4": 0.5748098019073019,
+        "binary_macro_f1_kelas_t4": 0.49146457515262076
+      },
+      "test": {
+        "mae": 0.7279723945131384,
+        "mae_class": 0.7172774869109948,
+        "macro_f1": 0.17691016128156695,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            2,
+            10,
+            5
+          ],
+          [
+            0,
+            0,
+            2,
+            36,
+            8
+          ],
+          [
+            0,
+            0,
+            1,
+            73,
+            22
+          ],
+          [
+            0,
+            0,
+            3,
+            140,
+            47
+          ],
+          [
+            0,
+            0,
+            2,
+            362,
+            242
+          ]
+        ],
+        "labels": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "binary_macro_f1_t3": 0.48294531672983215,
+        "binary_macro_f1_kelas_t3": 0.48294531672983215,
+        "binary_macro_f1_t4": 0.5640996934100382,
+        "binary_macro_f1_kelas_t4": 0.48392238698428774
+      }
+    }
+  },
+  "timings": {
+    "imputation_tuning_s": 2.00001522898674e-07,
+    "imputation_fit_s": 0.07826680000289343,
+    "rsvd_s": 2.7965380999958143,
+    "aggregation_s": 4.839999019168317e-05,
+    "total_s": 2.8986115000152495,
+    "test_eval_s": 0.14803110000502784
+  }
+}

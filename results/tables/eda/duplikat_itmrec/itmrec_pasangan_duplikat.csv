@@ -1,0 +1,433 @@
+UserID,Item,_pos_1,Class_1,Semester_1,Lockdown_1,Rating_1,App_1,Data_1,Ease_1,_pos_2,Class_2,Semester_2,Lockdown_2,Rating_2,App_2,Data_2,Ease_2,beda_semester,beda_lockdown,rating_identik,overall_beda,kriteria_beda,kelompok
+1001,23,908,DA,Spring,PRE,3,4,4,4,4493,DM,Fall,PRE,2,3,3,3,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1001,33,904,DA,Spring,PRE,4,3,4,3,4491,DM,Fall,PRE,5,4,4,4,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1001,37,910,DA,Spring,PRE,2,4,5,5,4490,DM,Fall,PRE,1,2,3,4,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1004,25,931,DA,Fall,PRE,2,2,2,3,4516,DM,Fall,PRE,2,2,3,3,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1004,26,923,DA,Fall,PRE,5,5,4,3,4517,DM,Fall,PRE,2,2,3,3,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1004,32,933,DA,Fall,PRE,3,2,3,2,4518,DM,Fall,PRE,2,2,3,3,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1004,49,926,DA,Fall,PRE,5,5,5,3,4515,DM,Fall,PRE,4,4,3,3,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1016,21,615,DA,Spring,PRE,5,4,4,4,3731,DM,Spring,PRE,5,4,4,4,False,False,True,False,False,1 rating identik
+1016,27,616,DA,Spring,PRE,4,4,5,5,3732,DM,Spring,PRE,4,4,5,5,False,False,True,False,False,1 rating identik
+1016,31,618,DA,Spring,PRE,2,2,3,2,3734,DM,Spring,PRE,2,2,3,2,False,False,True,False,False,1 rating identik
+1016,36,619,DA,Spring,PRE,1,2,2,2,3735,DM,Spring,PRE,1,2,2,2,False,False,True,False,False,1 rating identik
+1016,58,620,DA,Spring,PRE,1,2,2,2,3736,DM,Spring,PRE,1,2,2,2,False,False,True,False,False,1 rating identik
+1016,63,617,DA,Spring,PRE,5,5,4,5,3733,DM,Spring,PRE,5,5,4,5,False,False,True,False,False,1 rating identik
+1021,36,748,DA,Spring,PRE,5,5,4,4,3864,DM,Spring,PRE,5,5,4,4,False,False,True,False,False,1 rating identik
+1021,39,749,DA,Spring,PRE,4,4,4,4,3865,DM,Spring,PRE,4,4,4,4,False,False,True,False,False,1 rating identik
+1021,70,750,DA,Spring,PRE,5,4,4,4,3866,DM,Spring,PRE,5,4,4,4,False,False,True,False,False,1 rating identik
+1027,27,169,DA,Fall,PRE,2,2,2,2,4197,DM,Spring,PRE,2,4,4,3,True,False,False,False,True,"4 semester beda, lockdown sama, rating beda"
+1027,49,166,DA,Fall,PRE,4,5,4,4,4195,DM,Spring,PRE,4,4,4,4,True,False,False,False,True,"4 semester beda, lockdown sama, rating beda"
+1027,64,174,DA,Fall,PRE,2,1,2,3,4198,DM,Spring,PRE,2,4,4,3,True,False,False,False,True,"4 semester beda, lockdown sama, rating beda"
+1028,21,40,DA,Fall,PRE,4,4,4,4,4007,DM,Fall,PRE,4,3,4,3,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1028,26,42,DA,Fall,PRE,4,4,4,4,4008,DM,Fall,PRE,4,4,3,4,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1028,29,58,DA,Fall,PRE,2,1,2,2,4010,DM,Fall,PRE,2,5,3,2,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1028,40,49,DA,Fall,PRE,5,5,4,4,4009,DM,Fall,PRE,4,3,3,3,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1030,21,791,DA,Spring,PRE,3,3,3,3,3907,DM,Spring,PRE,3,3,3,3,False,False,True,False,False,1 rating identik
+1030,22,794,DA,Spring,PRE,1,1,1,1,3910,DM,Spring,PRE,1,1,1,1,False,False,True,False,False,1 rating identik
+1030,25,792,DA,Spring,PRE,4,4,4,4,3908,DM,Spring,PRE,4,4,4,4,False,False,True,False,False,1 rating identik
+1030,33,795,DA,Spring,PRE,1,1,1,1,3911,DM,Spring,PRE,1,1,1,1,False,False,True,False,False,1 rating identik
+1030,40,796,DA,Spring,PRE,1,1,1,1,3912,DM,Spring,PRE,1,1,1,1,False,False,True,False,False,1 rating identik
+1030,41,793,DA,Spring,PRE,5,5,5,3,3909,DM,Spring,PRE,5,5,5,3,False,False,True,False,False,1 rating identik
+1035,21,724,DA,Spring,PRE,4,4,4,3,3840,DM,Spring,PRE,4,4,4,3,False,False,True,False,False,1 rating identik
+1035,24,721,DA,Spring,PRE,3,2,2,3,3837,DM,Spring,PRE,3,2,2,3,False,False,True,False,False,1 rating identik
+1035,30,727,DA,Spring,PRE,2,1,2,1,3843,DM,Spring,PRE,2,1,2,1,False,False,True,False,False,1 rating identik
+1035,31,728,DA,Spring,PRE,2,1,1,2,3844,DM,Spring,PRE,2,1,1,2,False,False,True,False,False,1 rating identik
+1035,37,722,DA,Spring,PRE,2,3,3,3,3838,DM,Spring,PRE,2,3,3,3,False,False,True,False,False,1 rating identik
+1035,40,718,DA,Spring,PRE,4,4,3,4,3834,DM,Spring,PRE,4,4,3,4,False,False,True,False,False,1 rating identik
+1035,44,729,DA,Spring,PRE,2,2,2,1,3845,DM,Spring,PRE,2,2,2,1,False,False,True,False,False,1 rating identik
+1035,57,719,DA,Spring,PRE,5,5,4,4,3835,DM,Spring,PRE,5,5,4,4,False,False,True,False,False,1 rating identik
+1035,63,725,DA,Spring,PRE,3,4,3,3,3841,DM,Spring,PRE,3,4,3,3,False,False,True,False,False,1 rating identik
+1035,64,723,DA,Spring,PRE,2,1,2,2,3839,DM,Spring,PRE,2,1,2,2,False,False,True,False,False,1 rating identik
+1035,69,720,DA,Spring,PRE,4,5,4,4,3836,DM,Spring,PRE,4,5,4,4,False,False,True,False,False,1 rating identik
+1035,70,726,DA,Spring,PRE,4,5,4,3,3842,DM,Spring,PRE,4,5,4,3,False,False,True,False,False,1 rating identik
+1044,22,144,DA,Fall,PRE,4,4,3,3,4168,DM,Spring,PRE,4,2,4,3,True,False,False,False,True,"4 semester beda, lockdown sama, rating beda"
+1044,23,154,DA,Fall,PRE,1,2,1,1,4171,DM,Spring,PRE,1,4,3,2,True,False,False,False,True,"4 semester beda, lockdown sama, rating beda"
+1044,25,145,DA,Fall,PRE,4,4,3,3,4173,DM,Spring,PRE,1,4,3,3,True,False,False,True,False,"4 semester beda, lockdown sama, rating beda"
+1044,30,146,DA,Fall,PRE,5,5,4,4,4169,DM,Spring,PRE,4,3,2,3,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1044,49,147,DA,Fall,PRE,5,5,4,3,4170,DM,Spring,PRE,4,2,4,3,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1051,23,772,DA,Spring,PRE,2,1,2,1,3888,DM,Spring,PRE,2,1,2,1,False,False,True,False,False,1 rating identik
+1051,27,773,DA,Spring,PRE,2,2,2,2,3889,DM,Spring,PRE,2,2,2,2,False,False,True,False,False,1 rating identik
+1051,30,767,DA,Spring,PRE,5,5,4,5,3883,DM,Spring,PRE,5,5,4,5,False,False,True,False,False,1 rating identik
+1051,32,768,DA,Spring,PRE,5,5,5,4,3884,DM,Spring,PRE,5,5,5,4,False,False,True,False,False,1 rating identik
+1051,36,769,DA,Spring,PRE,4,4,4,4,3885,DM,Spring,PRE,4,4,4,4,False,False,True,False,False,1 rating identik
+1051,39,774,DA,Spring,PRE,1,2,1,1,3890,DM,Spring,PRE,1,2,1,1,False,False,True,False,False,1 rating identik
+1051,49,770,DA,Spring,PRE,5,5,5,5,3886,DM,Spring,PRE,5,5,5,5,False,False,True,False,False,1 rating identik
+1051,52,771,DA,Spring,PRE,4,4,4,5,3887,DM,Spring,PRE,4,4,4,5,False,False,True,False,False,1 rating identik
+1051,67,775,DA,Spring,PRE,1,1,1,1,3891,DM,Spring,PRE,1,1,1,1,False,False,True,False,False,1 rating identik
+1051,68,776,DA,Spring,PRE,1,1,2,2,3892,DM,Spring,PRE,1,1,2,2,False,False,True,False,False,1 rating identik
+1052,21,658,DA,Spring,PRE,3,4,5,3,3774,DM,Spring,PRE,3,4,5,3,False,False,True,False,False,1 rating identik
+1052,22,661,DA,Spring,PRE,2,2,2,2,3777,DM,Spring,PRE,2,2,2,2,False,False,True,False,False,1 rating identik
+1052,23,662,DA,Spring,PRE,2,2,2,2,3778,DM,Spring,PRE,2,2,2,2,False,False,True,False,False,1 rating identik
+1052,25,659,DA,Spring,PRE,4,5,5,5,3775,DM,Spring,PRE,4,5,5,5,False,False,True,False,False,1 rating identik
+1052,26,663,DA,Spring,PRE,2,2,2,2,3779,DM,Spring,PRE,2,2,2,2,False,False,True,False,False,1 rating identik
+1052,33,660,DA,Spring,PRE,5,3,5,4,3776,DM,Spring,PRE,5,3,5,4,False,False,True,False,False,1 rating identik
+1058,21,125,DA,Fall,PRE,4,5,4,4,4122,DM,Spring,PRE,5,4,4,4,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1058,30,126,DA,Fall,PRE,5,5,5,4,4123,DM,Spring,PRE,5,5,4,5,True,False,False,False,True,"4 semester beda, lockdown sama, rating beda"
+1059,31,636,DA,Spring,PRE,1,1,2,1,3752,DM,Spring,PRE,1,1,2,1,False,False,True,False,False,1 rating identik
+1059,32,630,DA,Spring,PRE,5,4,4,5,3746,DM,Spring,PRE,5,4,4,5,False,False,True,False,False,1 rating identik
+1059,40,631,DA,Spring,PRE,4,3,4,4,3747,DM,Spring,PRE,4,3,4,4,False,False,True,False,False,1 rating identik
+1059,50,637,DA,Spring,PRE,1,1,1,1,3753,DM,Spring,PRE,1,1,1,1,False,False,True,False,False,1 rating identik
+1059,57,632,DA,Spring,PRE,3,3,3,3,3748,DM,Spring,PRE,3,3,3,3,False,False,True,False,False,1 rating identik
+1059,58,633,DA,Spring,PRE,4,4,4,4,3749,DM,Spring,PRE,4,4,4,4,False,False,True,False,False,1 rating identik
+1059,63,634,DA,Spring,PRE,4,4,3,3,3750,DM,Spring,PRE,4,4,3,3,False,False,True,False,False,1 rating identik
+1059,67,635,DA,Spring,PRE,3,3,3,3,3751,DM,Spring,PRE,3,3,3,3,False,False,True,False,False,1 rating identik
+1059,70,638,DA,Spring,PRE,1,1,2,1,3754,DM,Spring,PRE,1,1,2,1,False,False,True,False,False,1 rating identik
+1063,21,857,DA,Fall,PRE,5,4,5,3,4366,DM,Fall,PRE,5,3,5,4,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1063,49,858,DA,Fall,PRE,4,3,3,4,4367,DM,Fall,PRE,5,3,4,4,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1068,26,1046,DA,Spring,PRE,5,4,5,4,4592,DM,Fall,PRE,5,5,3,4,True,False,False,False,True,"4 semester beda, lockdown sama, rating beda"
+1068,27,1052,DA,Spring,PRE,2,2,3,2,4598,DM,Fall,PRE,3,2,2,2,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1068,44,1049,DA,Spring,PRE,5,4,4,4,4594,DM,Fall,PRE,4,3,4,4,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1068,52,1050,DA,Spring,PRE,5,5,5,5,4596,DM,Fall,PRE,4,4,5,4,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1069,25,709,DA,Spring,PRE,2,1,2,2,3825,DM,Spring,PRE,2,1,2,2,False,False,True,False,False,1 rating identik
+1069,30,703,DA,Spring,PRE,4,5,4,4,3819,DM,Spring,PRE,4,5,4,4,False,False,True,False,False,1 rating identik
+1069,33,704,DA,Spring,PRE,5,4,4,4,3820,DM,Spring,PRE,5,4,4,4,False,False,True,False,False,1 rating identik
+1069,40,705,DA,Spring,PRE,5,3,3,4,3821,DM,Spring,PRE,5,3,3,4,False,False,True,False,False,1 rating identik
+1069,47,710,DA,Spring,PRE,1,2,2,2,3826,DM,Spring,PRE,1,2,2,2,False,False,True,False,False,1 rating identik
+1069,49,706,DA,Spring,PRE,4,4,4,4,3822,DM,Spring,PRE,4,4,4,4,False,False,True,False,False,1 rating identik
+1069,59,707,DA,Spring,PRE,4,5,4,4,3823,DM,Spring,PRE,4,5,4,4,False,False,True,False,False,1 rating identik
+1069,69,711,DA,Spring,PRE,2,2,2,2,3827,DM,Spring,PRE,2,2,2,2,False,False,True,False,False,1 rating identik
+1069,70,708,DA,Spring,PRE,4,4,4,4,3824,DM,Spring,PRE,4,4,4,4,False,False,True,False,False,1 rating identik
+1083,21,854,DA,Fall,PRE,2,2,2,5,4355,DM,Fall,PRE,4,5,5,5,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1083,44,850,DA,Fall,PRE,4,3,4,4,4356,DM,Fall,PRE,5,3,3,4,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1083,57,852,DA,Fall,PRE,4,3,3,3,4359,DM,Fall,PRE,5,5,5,4,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1083,63,853,DA,Fall,PRE,5,5,5,4,4361,DM,Fall,PRE,5,5,5,4,False,False,True,False,False,1 rating identik
+1084,25,697,DA,Spring,PRE,4,5,5,4,3813,DM,Spring,PRE,4,5,5,4,False,False,True,False,False,1 rating identik
+1084,30,698,DA,Spring,PRE,4,5,4,4,3814,DM,Spring,PRE,4,5,4,4,False,False,True,False,False,1 rating identik
+1084,38,700,DA,Spring,PRE,1,1,3,2,3816,DM,Spring,PRE,1,1,3,2,False,False,True,False,False,1 rating identik
+1084,41,699,DA,Spring,PRE,5,5,5,4,3815,DM,Spring,PRE,5,5,5,4,False,False,True,False,False,1 rating identik
+1084,51,701,DA,Spring,PRE,2,1,2,1,3817,DM,Spring,PRE,2,1,2,1,False,False,True,False,False,1 rating identik
+1084,68,702,DA,Spring,PRE,1,1,3,1,3818,DM,Spring,PRE,1,1,3,1,False,False,True,False,False,1 rating identik
+1087,21,1163,DA,Spring,PRE,3,4,3,4,3993,DM,Fall,PRE,5,2,4,1,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1087,23,1175,DA,Spring,PRE,1,1,1,1,3995,DM,Fall,PRE,5,4,4,2,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1087,25,1164,DA,Spring,PRE,4,3,2,3,3997,DM,Fall,PRE,3,2,3,3,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1087,26,1165,DA,Spring,PRE,3,3,3,2,3998,DM,Fall,PRE,3,3,3,3,True,False,False,False,True,"4 semester beda, lockdown sama, rating beda"
+1088,24,869,DA,Fall,PRE,5,4,5,3,4447,DM,Fall,PRE,5,4,5,4,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1088,25,870,DA,Fall,PRE,5,5,5,3,4451,DM,Fall,PRE,2,4,3,4,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1088,35,875,DA,Fall,PRE,2,3,3,2,4452,DM,Fall,PRE,2,4,3,4,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1088,36,871,DA,Fall,PRE,5,5,5,3,4448,DM,Fall,PRE,5,5,5,4,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1091,62,178,DA,Fall,PRE,4,4,4,4,4202,DM,Spring,PRE,4,3,5,3,True,False,False,False,True,"4 semester beda, lockdown sama, rating beda"
+1095,21,980,DA,Fall,PRE,5,5,4,3,4560,DM,Fall,PRE,5,5,3,3,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1095,26,981,DA,Fall,PRE,4,5,4,3,4561,DM,Fall,PRE,5,5,3,3,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1095,49,983,DA,Fall,PRE,5,5,4,3,4563,DM,Fall,PRE,5,4,3,3,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1102,21,205,DA,Fall,PRE,3,4,3,3,4223,DM,Spring,PRE,5,5,5,5,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1102,29,213,DA,Fall,PRE,2,2,2,2,4224,DM,Spring,PRE,5,5,5,5,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1102,38,207,DA,Fall,PRE,5,5,5,5,4225,DM,Spring,PRE,3,3,4,3,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1107,22,994,DA,Fall,PRE,1,1,1,3,4571,DM,Fall,PRE,2,3,2,4,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1107,27,995,DA,Fall,PRE,1,1,1,4,4572,DM,Fall,PRE,2,2,2,3,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1113,35,1358,DA,Spring,PRE,2,2,1,1,4052,DM,Fall,PRE,5,4,5,4,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1114,28,2472,DA,Fall,DUR,2,3,4,3,4785,DM,Spring,POS,4,4,5,4,True,True,False,True,True,2 lockdown beda (urutan waktu diketahui)
+1114,40,2473,DA,Fall,DUR,2,3,3,5,4788,DM,Spring,POS,1,2,3,2,True,True,False,True,True,2 lockdown beda (urutan waktu diketahui)
+1114,63,2470,DA,Fall,DUR,5,5,4,3,4787,DM,Spring,POS,5,5,5,4,True,True,False,False,True,2 lockdown beda (urutan waktu diketahui)
+1115,62,1883,DA,Fall,PRE,2,2,3,2,4329,DM,Fall,PRE,2,3,4,3,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1115,69,1880,DA,Fall,PRE,3,3,4,3,4323,DM,Fall,PRE,2,4,3,4,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1121,21,642,DA,Spring,PRE,4,5,5,5,3758,DM,Spring,PRE,4,5,5,5,False,False,True,False,False,1 rating identik
+1121,22,643,DA,Spring,PRE,5,4,5,4,3759,DM,Spring,PRE,5,4,5,4,False,False,True,False,False,1 rating identik
+1121,23,644,DA,Spring,PRE,4,5,5,5,3760,DM,Spring,PRE,4,5,5,5,False,False,True,False,False,1 rating identik
+1121,24,654,DA,Spring,PRE,1,1,2,2,3770,DM,Spring,PRE,1,1,2,2,False,False,True,False,False,1 rating identik
+1121,30,645,DA,Spring,PRE,5,5,5,5,3761,DM,Spring,PRE,5,5,5,5,False,False,True,False,False,1 rating identik
+1121,32,646,DA,Spring,PRE,5,5,5,5,3762,DM,Spring,PRE,5,5,5,5,False,False,True,False,False,1 rating identik
+1121,34,647,DA,Spring,PRE,4,5,5,4,3763,DM,Spring,PRE,4,5,5,4,False,False,True,False,False,1 rating identik
+1121,38,648,DA,Spring,PRE,5,5,5,4,3764,DM,Spring,PRE,5,5,5,4,False,False,True,False,False,1 rating identik
+1121,40,649,DA,Spring,PRE,5,5,5,4,3765,DM,Spring,PRE,5,5,5,4,False,False,True,False,False,1 rating identik
+1121,41,650,DA,Spring,PRE,4,4,5,4,3766,DM,Spring,PRE,4,4,5,4,False,False,True,False,False,1 rating identik
+1121,44,655,DA,Spring,PRE,2,2,2,2,3771,DM,Spring,PRE,2,2,2,2,False,False,True,False,False,1 rating identik
+1121,46,651,DA,Spring,PRE,5,5,5,5,3767,DM,Spring,PRE,5,5,5,5,False,False,True,False,False,1 rating identik
+1121,49,652,DA,Spring,PRE,5,5,5,4,3768,DM,Spring,PRE,5,5,5,4,False,False,True,False,False,1 rating identik
+1121,64,656,DA,Spring,PRE,1,1,2,3,3772,DM,Spring,PRE,1,1,2,3,False,False,True,False,False,1 rating identik
+1121,68,657,DA,Spring,PRE,2,2,2,2,3773,DM,Spring,PRE,2,2,2,2,False,False,True,False,False,1 rating identik
+1121,69,653,DA,Spring,PRE,5,4,5,4,3769,DM,Spring,PRE,5,4,5,4,False,False,True,False,False,1 rating identik
+1124,21,816,DA,Spring,PRE,4,5,4,5,3932,DM,Spring,PRE,4,5,4,5,False,False,True,False,False,1 rating identik
+1124,23,819,DA,Spring,PRE,3,1,1,3,3935,DM,Spring,PRE,3,1,1,3,False,False,True,False,False,1 rating identik
+1124,30,817,DA,Spring,PRE,5,3,3,4,3933,DM,Spring,PRE,5,3,3,4,False,False,True,False,False,1 rating identik
+1124,32,820,DA,Spring,PRE,1,1,2,3,3936,DM,Spring,PRE,1,1,2,3,False,False,True,False,False,1 rating identik
+1124,35,821,DA,Spring,PRE,1,1,1,1,3937,DM,Spring,PRE,1,1,1,1,False,False,True,False,False,1 rating identik
+1124,40,812,DA,Spring,PRE,3,4,5,3,3928,DM,Spring,PRE,3,4,5,3,False,False,True,False,False,1 rating identik
+1124,42,813,DA,Spring,PRE,1,2,2,2,3929,DM,Spring,PRE,1,2,2,2,False,False,True,False,False,1 rating identik
+1124,43,818,DA,Spring,PRE,3,3,3,3,3934,DM,Spring,PRE,3,3,3,3,False,False,True,False,False,1 rating identik
+1124,59,814,DA,Spring,PRE,3,2,3,2,3930,DM,Spring,PRE,3,2,3,2,False,False,True,False,False,1 rating identik
+1124,68,815,DA,Spring,PRE,1,2,2,2,3931,DM,Spring,PRE,1,2,2,2,False,False,True,False,False,1 rating identik
+1132,23,563,DA,Spring,PRE,2,3,3,1,3728,DM,Spring,PRE,2,3,3,1,False,False,True,False,False,1 rating identik
+1132,38,558,DA,Spring,PRE,5,4,4,3,3723,DM,Spring,PRE,5,4,4,3,False,False,True,False,False,1 rating identik
+1132,48,564,DA,Spring,PRE,2,2,3,1,3729,DM,Spring,PRE,2,2,3,1,False,False,True,False,False,1 rating identik
+1132,50,565,DA,Spring,PRE,2,3,3,1,3730,DM,Spring,PRE,2,3,3,1,False,False,True,False,False,1 rating identik
+1132,58,559,DA,Spring,PRE,4,4,4,3,3724,DM,Spring,PRE,4,4,4,3,False,False,True,False,False,1 rating identik
+1132,61,560,DA,Spring,PRE,4,4,4,3,3725,DM,Spring,PRE,4,4,4,3,False,False,True,False,False,1 rating identik
+1132,63,561,DA,Spring,PRE,5,5,5,4,3726,DM,Spring,PRE,5,5,5,4,False,False,True,False,False,1 rating identik
+1132,69,562,DA,Spring,PRE,5,5,5,3,3727,DM,Spring,PRE,5,5,5,3,False,False,True,False,False,1 rating identik
+1134,27,1947,DA,Fall,PRE,2,4,4,4,4426,DM,Fall,PRE,5,5,5,4,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1134,29,1945,DA,Fall,PRE,5,4,5,5,4422,DM,Fall,PRE,3,3,3,2,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1134,31,1946,DA,Fall,PRE,5,5,5,5,4430,DM,Fall,PRE,3,5,5,5,False,False,False,True,False,"3 semester & lockdown sama, rating beda"
+1134,33,1933,DA,Fall,PRE,3,3,4,5,4427,DM,Fall,PRE,5,5,5,4,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1134,35,1935,DA,Fall,PRE,5,5,5,4,4423,DM,Fall,PRE,2,4,4,2,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1134,54,1944,DA,Fall,PRE,1,2,3,3,4433,DM,Fall,PRE,3,5,4,5,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1135,34,839,DA,Fall,PRE,1,1,2,3,4306,DM,Fall,PRE,2,2,2,2,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1141,21,691,DA,Spring,PRE,5,5,5,5,3807,DM,Spring,PRE,5,5,5,5,False,False,True,False,False,1 rating identik
+1141,23,694,DA,Spring,PRE,3,3,2,2,3810,DM,Spring,PRE,3,3,2,2,False,False,True,False,False,1 rating identik
+1141,38,695,DA,Spring,PRE,2,2,2,3,3811,DM,Spring,PRE,2,2,2,3,False,False,True,False,False,1 rating identik
+1141,40,692,DA,Spring,PRE,5,5,5,5,3808,DM,Spring,PRE,5,5,5,5,False,False,True,False,False,1 rating identik
+1141,57,696,DA,Spring,PRE,3,2,3,2,3812,DM,Spring,PRE,3,2,3,2,False,False,True,False,False,1 rating identik
+1141,62,693,DA,Spring,PRE,5,5,5,5,3809,DM,Spring,PRE,5,5,5,5,False,False,True,False,False,1 rating identik
+1146,21,61,DA,Fall,PRE,4,4,4,4,4029,DM,Fall,PRE,5,5,5,5,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1146,25,62,DA,Fall,PRE,3,4,4,3,4030,DM,Fall,PRE,5,5,5,5,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1146,30,66,DA,Fall,PRE,4,4,4,4,4031,DM,Fall,PRE,5,5,5,5,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1146,32,67,DA,Fall,PRE,5,5,5,4,4032,DM,Fall,PRE,5,5,5,5,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1146,37,69,DA,Fall,PRE,5,5,5,4,4034,DM,Fall,PRE,4,3,3,4,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1146,40,70,DA,Fall,PRE,5,5,4,4,4035,DM,Fall,PRE,4,4,4,4,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1146,49,71,DA,Fall,PRE,5,5,4,4,4036,DM,Fall,PRE,5,5,5,5,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1146,58,73,DA,Fall,PRE,4,4,4,4,4039,DM,Fall,PRE,4,3,3,4,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1146,60,74,DA,Fall,PRE,3,3,3,3,4041,DM,Fall,PRE,5,5,5,4,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1146,61,75,DA,Fall,PRE,5,4,4,4,4042,DM,Fall,PRE,4,4,4,4,False,False,False,True,False,"3 semester & lockdown sama, rating beda"
+1146,68,81,DA,Fall,PRE,1,1,2,2,4048,DM,Fall,PRE,1,1,1,2,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1146,69,78,DA,Fall,PRE,4,4,4,4,4043,DM,Fall,PRE,5,5,5,5,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1147,22,827,DA,Spring,PRE,1,1,1,1,3943,DM,Spring,PRE,1,1,1,1,False,False,True,False,False,1 rating identik
+1147,24,828,DA,Spring,PRE,1,1,1,1,3944,DM,Spring,PRE,1,1,1,1,False,False,True,False,False,1 rating identik
+1147,25,829,DA,Spring,PRE,1,1,1,1,3945,DM,Spring,PRE,1,1,1,1,False,False,True,False,False,1 rating identik
+1147,32,822,DA,Spring,PRE,4,4,4,4,3938,DM,Spring,PRE,4,4,4,4,False,False,True,False,False,1 rating identik
+1147,39,823,DA,Spring,PRE,5,5,5,4,3939,DM,Spring,PRE,5,5,5,4,False,False,True,False,False,1 rating identik
+1147,48,824,DA,Spring,PRE,4,4,4,4,3940,DM,Spring,PRE,4,4,4,4,False,False,True,False,False,1 rating identik
+1147,65,825,DA,Spring,PRE,4,4,5,4,3941,DM,Spring,PRE,4,4,5,4,False,False,True,False,False,1 rating identik
+1147,66,826,DA,Spring,PRE,5,5,4,4,3942,DM,Spring,PRE,5,5,4,4,False,False,True,False,False,1 rating identik
+1151,69,8,DA,Fall,PRE,5,4,5,4,3949,DM,Fall,PRE,5,4,4,3,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1158,21,742,DA,Spring,PRE,5,5,5,5,3858,DM,Spring,PRE,5,5,5,5,False,False,True,False,False,1 rating identik
+1158,23,745,DA,Spring,PRE,3,3,3,3,3861,DM,Spring,PRE,3,3,3,3,False,False,True,False,False,1 rating identik
+1158,27,743,DA,Spring,PRE,5,5,5,5,3859,DM,Spring,PRE,5,5,5,5,False,False,True,False,False,1 rating identik
+1158,29,746,DA,Spring,PRE,3,3,3,3,3862,DM,Spring,PRE,3,3,3,3,False,False,True,False,False,1 rating identik
+1158,34,744,DA,Spring,PRE,5,5,5,5,3860,DM,Spring,PRE,5,5,5,5,False,False,True,False,False,1 rating identik
+1158,38,747,DA,Spring,PRE,3,3,3,3,3863,DM,Spring,PRE,3,3,3,3,False,False,True,False,False,1 rating identik
+1168,32,197,DA,Fall,PRE,5,5,4,4,4213,DM,Spring,PRE,3,2,2,3,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1168,64,204,DA,Fall,PRE,1,1,1,2,4222,DM,Spring,PRE,3,3,3,4,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1171,27,183,DA,Fall,PRE,5,5,5,4,4209,DM,Spring,PRE,2,3,2,3,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1173,22,3,DA,Fall,PRE,1,1,2,2,4510,DM,Fall,PRE,1,1,1,2,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1173,31,5,DA,Fall,PRE,1,2,2,2,4511,DM,Fall,PRE,1,2,1,2,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1180,22,352,DA,Fall,PRE,2,2,2,2,3479,DM,Fall,PRE,3,2,2,2,False,False,False,True,False,"3 semester & lockdown sama, rating beda"
+1180,25,349,DA,Fall,PRE,4,3,5,4,3474,DM,Fall,PRE,4,4,4,4,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1180,29,353,DA,Fall,PRE,1,3,3,2,3480,DM,Fall,PRE,2,2,1,2,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1180,61,351,DA,Fall,PRE,4,5,4,4,3476,DM,Fall,PRE,5,4,4,4,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1189,30,1909,DA,Fall,PRE,5,5,4,3,4392,DM,Fall,PRE,2,2,4,3,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1190,21,2460,DA,Fall,DUR,5,5,5,4,4766,DM,Spring,POS,5,4,5,5,True,True,False,False,True,2 lockdown beda (urutan waktu diketahui)
+1232,30,797,DA,Spring,PRE,5,5,5,4,3913,DM,Spring,PRE,5,5,5,4,False,False,True,False,False,1 rating identik
+1232,33,798,DA,Spring,PRE,4,5,4,3,3914,DM,Spring,PRE,4,5,4,3,False,False,True,False,False,1 rating identik
+1232,38,802,DA,Spring,PRE,2,3,2,3,3918,DM,Spring,PRE,2,3,2,3,False,False,True,False,False,1 rating identik
+1232,40,799,DA,Spring,PRE,5,5,5,3,3915,DM,Spring,PRE,5,5,5,3,False,False,True,False,False,1 rating identik
+1232,49,803,DA,Spring,PRE,1,3,1,2,3919,DM,Spring,PRE,1,3,1,2,False,False,True,False,False,1 rating identik
+1232,54,800,DA,Spring,PRE,4,4,4,4,3916,DM,Spring,PRE,4,4,4,4,False,False,True,False,False,1 rating identik
+1232,58,804,DA,Spring,PRE,1,3,1,2,3920,DM,Spring,PRE,1,3,1,2,False,False,True,False,False,1 rating identik
+1232,69,801,DA,Spring,PRE,4,4,4,3,3917,DM,Spring,PRE,4,4,4,3,False,False,True,False,False,1 rating identik
+1235,21,2474,DA,Fall,DUR,4,4,4,2,4865,DM,Spring,POS,5,4,4,3,True,True,False,True,True,2 lockdown beda (urutan waktu diketahui)
+1235,25,2475,DA,Fall,DUR,4,4,4,3,4871,DM,Spring,POS,1,3,2,3,True,True,False,True,True,2 lockdown beda (urutan waktu diketahui)
+1235,30,2478,DA,Fall,DUR,2,3,4,4,4866,DM,Spring,POS,4,4,4,4,True,True,False,True,True,2 lockdown beda (urutan waktu diketahui)
+1235,40,2476,DA,Fall,DUR,4,4,4,4,4868,DM,Spring,POS,4,4,5,3,True,True,False,False,True,2 lockdown beda (urutan waktu diketahui)
+1239,25,712,DA,Spring,PRE,5,5,4,3,3828,DM,Spring,PRE,5,5,4,3,False,False,True,False,False,1 rating identik
+1239,39,715,DA,Spring,PRE,1,1,1,1,3831,DM,Spring,PRE,1,1,1,1,False,False,True,False,False,1 rating identik
+1239,48,716,DA,Spring,PRE,1,1,1,1,3832,DM,Spring,PRE,1,1,1,1,False,False,True,False,False,1 rating identik
+1239,49,713,DA,Spring,PRE,5,5,5,3,3829,DM,Spring,PRE,5,5,5,3,False,False,True,False,False,1 rating identik
+1239,53,717,DA,Spring,PRE,1,1,1,1,3833,DM,Spring,PRE,1,1,1,1,False,False,True,False,False,1 rating identik
+1239,65,714,DA,Spring,PRE,5,5,5,3,3830,DM,Spring,PRE,5,5,5,3,False,False,True,False,False,1 rating identik
+1242,29,939,DA,Fall,PRE,2,3,3,4,4524,DM,Fall,PRE,1,2,3,2,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1242,40,936,DA,Fall,PRE,5,4,4,5,4520,DM,Fall,PRE,5,5,4,4,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1248,23,783,DA,Spring,PRE,5,5,5,4,3899,DM,Spring,PRE,5,5,5,4,False,False,True,False,False,1 rating identik
+1248,28,788,DA,Spring,PRE,2,1,2,1,3904,DM,Spring,PRE,2,1,2,1,False,False,True,False,False,1 rating identik
+1248,30,789,DA,Spring,PRE,2,1,2,1,3905,DM,Spring,PRE,2,1,2,1,False,False,True,False,False,1 rating identik
+1248,32,784,DA,Spring,PRE,5,5,5,4,3900,DM,Spring,PRE,5,5,5,4,False,False,True,False,False,1 rating identik
+1248,35,790,DA,Spring,PRE,2,1,2,1,3906,DM,Spring,PRE,2,1,2,1,False,False,True,False,False,1 rating identik
+1248,40,785,DA,Spring,PRE,5,5,5,4,3901,DM,Spring,PRE,5,5,5,4,False,False,True,False,False,1 rating identik
+1248,43,786,DA,Spring,PRE,5,5,5,4,3902,DM,Spring,PRE,5,5,5,4,False,False,True,False,False,1 rating identik
+1248,60,787,DA,Spring,PRE,5,5,5,4,3903,DM,Spring,PRE,5,5,5,4,False,False,True,False,False,1 rating identik
+1249,25,1029,DA,Fall,PRE,5,4,4,5,4586,DM,Fall,PRE,5,5,4,4,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1249,29,1031,DA,Fall,PRE,5,5,4,5,4589,DM,Fall,PRE,2,5,4,4,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1249,30,1032,DA,Fall,PRE,4,5,4,5,4590,DM,Fall,PRE,2,5,4,3,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1249,49,1043,DA,Fall,PRE,3,5,4,4,4588,DM,Fall,PRE,5,5,4,4,False,False,False,True,False,"3 semester & lockdown sama, rating beda"
+1261,21,355,DA,Fall,PRE,5,5,5,3,3516,DM,Fall,PRE,5,5,5,5,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1261,25,356,DA,Fall,PRE,5,5,5,3,3517,DM,Fall,PRE,5,5,5,5,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1261,26,361,DA,Fall,PRE,1,1,1,1,3523,DM,Fall,PRE,1,1,1,1,False,False,True,False,False,1 rating identik
+1261,36,359,DA,Fall,PRE,5,5,5,3,3518,DM,Fall,PRE,4,4,4,4,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1261,49,360,DA,Fall,PRE,5,5,5,3,3520,DM,Fall,PRE,5,5,5,5,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1264,21,20,DA,Fall,PRE,4,5,5,4,3959,DM,Fall,PRE,5,4,5,4,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1264,23,21,DA,Fall,PRE,4,5,5,3,3960,DM,Fall,PRE,4,3,3,3,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1264,25,22,DA,Fall,PRE,4,5,5,4,3961,DM,Fall,PRE,4,5,4,4,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1264,31,24,DA,Fall,PRE,5,5,5,5,3963,DM,Fall,PRE,5,5,4,5,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1264,35,25,DA,Fall,PRE,4,5,5,4,3966,DM,Fall,PRE,4,3,4,4,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1264,40,27,DA,Fall,PRE,4,5,5,4,3970,DM,Fall,PRE,4,3,3,3,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1264,47,29,DA,Fall,PRE,4,5,4,3,3971,DM,Fall,PRE,4,3,3,3,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1264,62,33,DA,Fall,PRE,4,4,5,4,3974,DM,Fall,PRE,5,5,5,5,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1264,68,39,DA,Fall,PRE,1,1,1,1,3977,DM,Fall,PRE,1,2,1,4,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1278,23,111,DA,Fall,PRE,5,5,5,4,4105,DM,Spring,PRE,3,4,4,4,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1278,25,114,DA,Fall,PRE,1,1,1,1,4103,DM,Spring,PRE,4,4,4,4,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1279,34,895,DA,Spring,PRE,2,2,3,2,4474,DM,Fall,PRE,1,4,4,4,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1279,35,896,DA,Spring,PRE,1,1,2,1,4475,DM,Fall,PRE,1,3,4,4,True,False,False,False,True,"4 semester beda, lockdown sama, rating beda"
+1284,21,88,DA,Fall,PRE,5,4,4,4,4064,DM,Spring,PRE,5,4,4,5,True,False,False,False,True,"4 semester beda, lockdown sama, rating beda"
+1284,23,89,DA,Fall,PRE,4,4,4,4,4065,DM,Spring,PRE,5,4,4,5,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1284,42,95,DA,Fall,PRE,3,3,3,3,4066,DM,Spring,PRE,5,5,5,5,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1284,49,96,DA,Fall,PRE,4,3,3,3,4067,DM,Spring,PRE,5,5,5,4,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1287,21,960,DA,Fall,PRE,4,4,4,2,4554,DM,Fall,PRE,5,4,4,5,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1287,22,961,DA,Fall,PRE,5,5,2,2,4557,DM,Fall,PRE,1,2,1,1,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1287,58,971,DA,Fall,PRE,5,4,4,2,4556,DM,Fall,PRE,5,4,4,4,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1297,21,1798,DA,Spring,PRE,4,4,3,3,3407,DM,Fall,PRE,4,4,4,4,True,False,False,False,True,"4 semester beda, lockdown sama, rating beda"
+1297,22,1799,DA,Spring,PRE,5,5,3,3,3408,DM,Fall,PRE,5,5,4,4,True,False,False,False,True,"4 semester beda, lockdown sama, rating beda"
+1297,23,1800,DA,Spring,PRE,4,4,3,3,3409,DM,Fall,PRE,4,5,4,4,True,False,False,False,True,"4 semester beda, lockdown sama, rating beda"
+1297,27,1801,DA,Spring,PRE,5,5,3,3,3411,DM,Fall,PRE,5,5,4,4,True,False,False,False,True,"4 semester beda, lockdown sama, rating beda"
+1297,30,1802,DA,Spring,PRE,4,5,3,3,3412,DM,Fall,PRE,4,4,4,4,True,False,False,False,True,"4 semester beda, lockdown sama, rating beda"
+1297,37,1804,DA,Spring,PRE,4,4,3,3,3414,DM,Fall,PRE,5,5,4,4,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1297,38,1805,DA,Spring,PRE,4,4,3,3,3415,DM,Fall,PRE,4,4,4,4,True,False,False,False,True,"4 semester beda, lockdown sama, rating beda"
+1297,45,1810,DA,Spring,PRE,1,1,3,3,3420,DM,Fall,PRE,4,3,4,4,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1297,52,1811,DA,Spring,PRE,1,1,3,3,3427,DM,Fall,PRE,1,1,3,2,True,False,False,False,True,"4 semester beda, lockdown sama, rating beda"
+1304,61,1023,DA,Fall,PRE,4,4,4,3,4582,DM,Fall,PRE,5,3,3,2,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1312,32,1872,DA,Fall,PRE,4,3,3,3,4315,DM,Fall,PRE,4,5,3,4,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1324,36,18,DA,Fall,PRE,1,1,2,1,3957,DM,Fall,PRE,1,2,2,4,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1324,69,16,DA,Fall,PRE,4,5,4,4,3955,DM,Fall,PRE,4,3,4,3,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1328,35,1636,DA,Spring,PRE,2,3,3,3,3385,DM,Fall,PRE,4,5,5,4,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1328,38,1637,DA,Spring,PRE,2,4,1,2,3387,DM,Fall,PRE,5,5,3,4,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1328,39,1632,DA,Spring,PRE,4,2,4,4,3402,DM,Fall,PRE,2,3,1,1,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1328,51,1633,DA,Spring,PRE,4,4,5,2,3392,DM,Fall,PRE,4,3,4,5,True,False,False,False,True,"4 semester beda, lockdown sama, rating beda"
+1330,21,730,DA,Spring,PRE,5,3,5,5,3846,DM,Spring,PRE,5,3,5,5,False,False,True,False,False,1 rating identik
+1330,24,738,DA,Spring,PRE,3,2,3,3,3854,DM,Spring,PRE,3,2,3,3,False,False,True,False,False,1 rating identik
+1330,28,739,DA,Spring,PRE,3,3,2,3,3855,DM,Spring,PRE,3,3,2,3,False,False,True,False,False,1 rating identik
+1330,33,731,DA,Spring,PRE,5,4,4,4,3847,DM,Spring,PRE,5,4,4,4,False,False,True,False,False,1 rating identik
+1330,35,732,DA,Spring,PRE,5,3,5,5,3848,DM,Spring,PRE,5,3,5,5,False,False,True,False,False,1 rating identik
+1330,44,740,DA,Spring,PRE,3,3,3,2,3856,DM,Spring,PRE,3,3,3,2,False,False,True,False,False,1 rating identik
+1330,49,733,DA,Spring,PRE,5,3,5,5,3849,DM,Spring,PRE,5,3,5,5,False,False,True,False,False,1 rating identik
+1330,50,734,DA,Spring,PRE,5,3,4,4,3850,DM,Spring,PRE,5,3,4,4,False,False,True,False,False,1 rating identik
+1330,54,741,DA,Spring,PRE,3,2,2,2,3857,DM,Spring,PRE,3,2,2,2,False,False,True,False,False,1 rating identik
+1330,56,735,DA,Spring,PRE,5,4,5,5,3851,DM,Spring,PRE,5,4,5,5,False,False,True,False,False,1 rating identik
+1330,69,736,DA,Spring,PRE,5,5,5,4,3852,DM,Spring,PRE,5,5,5,4,False,False,True,False,False,1 rating identik
+1330,70,737,DA,Spring,PRE,5,4,5,5,3853,DM,Spring,PRE,5,4,5,5,False,False,True,False,False,1 rating identik
+1332,30,757,DA,Spring,PRE,5,4,4,4,3873,DM,Spring,PRE,5,4,4,4,False,False,True,False,False,1 rating identik
+1332,32,758,DA,Spring,PRE,4,4,3,3,3874,DM,Spring,PRE,4,4,3,3,False,False,True,False,False,1 rating identik
+1332,38,764,DA,Spring,PRE,2,3,2,3,3880,DM,Spring,PRE,2,3,2,3,False,False,True,False,False,1 rating identik
+1332,49,759,DA,Spring,PRE,5,5,4,4,3875,DM,Spring,PRE,5,5,4,4,False,False,True,False,False,1 rating identik
+1332,58,760,DA,Spring,PRE,5,5,4,4,3876,DM,Spring,PRE,5,5,4,4,False,False,True,False,False,1 rating identik
+1332,60,761,DA,Spring,PRE,4,4,5,4,3877,DM,Spring,PRE,4,4,5,4,False,False,True,False,False,1 rating identik
+1332,62,762,DA,Spring,PRE,5,5,5,3,3878,DM,Spring,PRE,5,5,5,3,False,False,True,False,False,1 rating identik
+1332,64,763,DA,Spring,PRE,5,5,5,4,3879,DM,Spring,PRE,5,5,5,4,False,False,True,False,False,1 rating identik
+1332,68,765,DA,Spring,PRE,1,2,2,2,3881,DM,Spring,PRE,1,2,2,2,False,False,True,False,False,1 rating identik
+1332,69,766,DA,Spring,PRE,3,2,1,1,3882,DM,Spring,PRE,3,2,1,1,False,False,True,False,False,1 rating identik
+1335,21,954,DA,Spring,PRE,4,5,5,3,4549,DM,Fall,PRE,2,3,2,2,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1340,32,216,DA,Fall,PRE,4,4,4,4,4244,DM,Spring,PRE,4,4,4,4,True,False,True,False,False,1 rating identik
+1342,21,670,DA,Spring,PRE,4,4,4,4,3786,DM,Spring,PRE,4,4,4,4,False,False,True,False,False,1 rating identik
+1342,25,675,DA,Spring,PRE,1,2,1,2,3791,DM,Spring,PRE,1,2,1,2,False,False,True,False,False,1 rating identik
+1342,30,671,DA,Spring,PRE,5,5,4,5,3787,DM,Spring,PRE,5,5,4,5,False,False,True,False,False,1 rating identik
+1342,32,672,DA,Spring,PRE,4,4,3,4,3788,DM,Spring,PRE,4,4,3,4,False,False,True,False,False,1 rating identik
+1342,53,676,DA,Spring,PRE,2,2,1,2,3792,DM,Spring,PRE,2,2,1,2,False,False,True,False,False,1 rating identik
+1342,63,677,DA,Spring,PRE,3,2,1,2,3793,DM,Spring,PRE,3,2,1,2,False,False,True,False,False,1 rating identik
+1342,65,673,DA,Spring,PRE,4,4,3,4,3789,DM,Spring,PRE,4,4,3,4,False,False,True,False,False,1 rating identik
+1342,70,674,DA,Spring,PRE,5,5,4,5,3790,DM,Spring,PRE,5,5,4,5,False,False,True,False,False,1 rating identik
+1346,30,754,DA,Spring,PRE,3,2,3,3,3870,DM,Spring,PRE,3,2,3,3,False,False,True,False,False,1 rating identik
+1346,32,751,DA,Spring,PRE,4,5,4,4,3867,DM,Spring,PRE,4,5,4,4,False,False,True,False,False,1 rating identik
+1346,38,755,DA,Spring,PRE,2,2,3,3,3871,DM,Spring,PRE,2,2,3,3,False,False,True,False,False,1 rating identik
+1346,40,752,DA,Spring,PRE,4,4,4,4,3868,DM,Spring,PRE,4,4,4,4,False,False,True,False,False,1 rating identik
+1346,49,753,DA,Spring,PRE,4,4,4,4,3869,DM,Spring,PRE,4,4,4,4,False,False,True,False,False,1 rating identik
+1346,64,756,DA,Spring,PRE,2,2,3,3,3872,DM,Spring,PRE,2,2,3,3,False,False,True,False,False,1 rating identik
+1348,21,1884,DA,Fall,PRE,5,4,4,4,4333,DM,Fall,PRE,1,4,3,4,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1348,22,1887,DA,Fall,PRE,1,3,3,3,4334,DM,Fall,PRE,1,2,3,3,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1348,49,1886,DA,Fall,PRE,4,4,4,4,4332,DM,Fall,PRE,4,4,3,4,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1358,21,833,DA,Fall,PRE,2,2,4,4,4296,DM,Fall,PRE,5,5,5,3,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1358,22,834,DA,Fall,PRE,1,2,3,3,4299,DM,Fall,PRE,2,2,2,2,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1358,25,831,DA,Fall,PRE,3,2,4,3,4297,DM,Fall,PRE,5,5,5,3,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1371,23,1279,DA,Spring,PRE,2,3,2,2,4026,DM,Fall,PRE,2,2,2,2,True,False,False,False,True,"4 semester beda, lockdown sama, rating beda"
+1376,24,1928,DA,Fall,PRE,2,4,4,3,4407,DM,Fall,PRE,3,3,3,3,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1376,25,1924,DA,Fall,PRE,5,5,5,3,4408,DM,Fall,PRE,5,5,3,3,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1376,30,1925,DA,Fall,PRE,4,4,4,3,4409,DM,Fall,PRE,4,5,3,3,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1390,27,85,DA,Fall,PRE,1,2,2,2,4057,DM,Spring,PRE,5,4,4,4,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1390,69,84,DA,Fall,PRE,4,4,5,5,4060,DM,Spring,PRE,4,4,4,5,True,False,False,False,True,"4 semester beda, lockdown sama, rating beda"
+1393,26,1851,DA,Fall,PRE,2,3,3,3,4618,DM,Fall,DUR,3,1,1,1,False,True,False,True,True,2 lockdown beda (urutan waktu diketahui)
+1393,40,1849,DA,Fall,PRE,4,4,2,2,4626,DM,Fall,DUR,2,2,2,3,False,True,False,True,True,2 lockdown beda (urutan waktu diketahui)
+1393,64,1853,DA,Fall,PRE,3,3,2,3,4625,DM,Fall,DUR,4,3,4,4,False,True,False,True,True,2 lockdown beda (urutan waktu diketahui)
+1394,31,123,DA,Fall,PRE,3,3,2,1,4117,DM,Spring,PRE,4,5,4,4,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1397,22,1214,DA,Spring,PRE,1,1,1,1,4004,DM,Fall,PRE,1,1,1,1,True,False,True,False,False,1 rating identik
+1397,23,1215,DA,Spring,PRE,1,1,1,1,4005,DM,Fall,PRE,1,1,1,1,True,False,True,False,False,1 rating identik
+1397,27,1217,DA,Spring,PRE,2,2,2,2,4006,DM,Fall,PRE,1,1,1,1,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1397,30,1219,DA,Spring,PRE,3,3,3,3,3999,DM,Fall,PRE,3,3,3,3,True,False,True,False,False,1 rating identik
+1397,57,1208,DA,Spring,PRE,4,3,3,3,4000,DM,Fall,PRE,5,5,5,3,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1397,63,1210,DA,Spring,PRE,3,5,4,4,4001,DM,Fall,PRE,4,3,3,3,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1397,64,1229,DA,Spring,PRE,1,1,1,1,4002,DM,Fall,PRE,5,5,5,3,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1397,65,1211,DA,Spring,PRE,4,5,5,5,4003,DM,Fall,PRE,4,3,3,3,True,False,False,False,True,"4 semester beda, lockdown sama, rating beda"
+1401,22,884,DA,Fall,PRE,4,4,5,4,4465,DM,Fall,PRE,5,4,4,4,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1401,23,885,DA,Fall,PRE,5,5,5,4,4466,DM,Fall,PRE,4,4,4,4,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1401,24,886,DA,Fall,PRE,5,5,4,4,4467,DM,Fall,PRE,5,4,5,5,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1401,25,876,DA,Fall,PRE,4,4,4,4,4463,DM,Fall,PRE,5,5,4,5,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1401,34,890,DA,Fall,PRE,2,3,3,3,4469,DM,Fall,PRE,2,4,4,4,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1401,36,882,DA,Fall,PRE,2,5,5,4,4464,DM,Fall,PRE,3,5,5,5,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1404,21,948,DA,Fall,PRE,4,4,4,3,4541,DM,Fall,PRE,4,3,3,3,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1404,25,949,DA,Fall,PRE,5,4,4,3,4542,DM,Fall,PRE,4,3,3,3,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1404,36,951,DA,Fall,PRE,2,2,2,2,4545,DM,Fall,PRE,2,2,2,3,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1405,46,1379,DA,Spring,PRE,2,3,3,2,4274,DM,Spring,PRE,5,5,4,3,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1405,49,1377,DA,Spring,PRE,5,5,3,3,4275,DM,Spring,PRE,5,4,4,3,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1407,24,809,DA,Spring,PRE,1,1,2,3,3925,DM,Spring,PRE,1,1,2,3,False,False,True,False,False,1 rating identik
+1407,26,805,DA,Spring,PRE,4,5,4,4,3921,DM,Spring,PRE,4,5,4,4,False,False,True,False,False,1 rating identik
+1407,32,806,DA,Spring,PRE,5,5,4,4,3922,DM,Spring,PRE,5,5,4,4,False,False,True,False,False,1 rating identik
+1407,35,810,DA,Spring,PRE,1,1,1,2,3926,DM,Spring,PRE,1,1,1,2,False,False,True,False,False,1 rating identik
+1407,36,811,DA,Spring,PRE,2,1,2,2,3927,DM,Spring,PRE,2,1,2,2,False,False,True,False,False,1 rating identik
+1407,37,807,DA,Spring,PRE,4,4,3,3,3923,DM,Spring,PRE,4,4,3,3,False,False,True,False,False,1 rating identik
+1407,64,808,DA,Spring,PRE,5,5,4,4,3924,DM,Spring,PRE,5,5,4,4,False,False,True,False,False,1 rating identik
+1408,22,625,DA,Spring,PRE,3,3,2,3,3741,DM,Spring,PRE,3,3,2,3,False,False,True,False,False,1 rating identik
+1408,27,626,DA,Spring,PRE,3,3,2,3,3742,DM,Spring,PRE,3,3,2,3,False,False,True,False,False,1 rating identik
+1408,30,621,DA,Spring,PRE,4,5,4,4,3737,DM,Spring,PRE,4,5,4,4,False,False,True,False,False,1 rating identik
+1408,32,622,DA,Spring,PRE,4,4,3,3,3738,DM,Spring,PRE,4,4,3,3,False,False,True,False,False,1 rating identik
+1408,37,627,DA,Spring,PRE,3,3,2,3,3743,DM,Spring,PRE,3,3,2,3,False,False,True,False,False,1 rating identik
+1408,40,623,DA,Spring,PRE,4,4,3,3,3739,DM,Spring,PRE,4,4,3,3,False,False,True,False,False,1 rating identik
+1408,49,624,DA,Spring,PRE,4,5,3,4,3740,DM,Spring,PRE,4,5,3,4,False,False,True,False,False,1 rating identik
+1408,68,628,DA,Spring,PRE,3,3,2,3,3744,DM,Spring,PRE,3,3,2,3,False,False,True,False,False,1 rating identik
+1408,70,629,DA,Spring,PRE,3,3,2,3,3745,DM,Spring,PRE,3,3,2,3,False,False,True,False,False,1 rating identik
+1411,21,1854,DA,Fall,PRE,5,4,5,4,4279,DM,Fall,PRE,5,5,5,4,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1411,49,1855,DA,Fall,PRE,5,4,5,4,4280,DM,Fall,PRE,5,5,5,4,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1411,53,1859,DA,Fall,PRE,1,3,3,3,4283,DM,Fall,PRE,2,3,3,3,False,False,False,True,False,"3 semester & lockdown sama, rating beda"
+1411,69,1856,DA,Fall,PRE,5,4,5,4,4281,DM,Fall,PRE,5,5,5,4,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1418,42,847,DA,Fall,PRE,3,4,4,4,4349,DM,Fall,PRE,5,5,5,5,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1425,39,162,DA,Fall,PRE,2,1,2,2,4192,DM,Spring,PRE,2,3,3,3,True,False,False,False,True,"4 semester beda, lockdown sama, rating beda"
+1429,31,103,DA,Fall,PRE,4,4,3,4,4084,DM,Spring,PRE,5,5,3,2,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1429,49,109,DA,Fall,PRE,2,3,1,2,4087,DM,Spring,PRE,4,4,3,5,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1431,21,1860,DA,Fall,PRE,4,4,5,4,4285,DM,Fall,PRE,4,3,4,3,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1431,34,1862,DA,Fall,PRE,5,5,5,3,4288,DM,Fall,PRE,5,5,5,3,False,False,True,False,False,1 rating identik
+1431,38,1863,DA,Fall,PRE,5,5,5,3,4289,DM,Fall,PRE,5,3,4,3,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1431,53,1870,DA,Fall,PRE,1,3,4,3,4294,DM,Fall,PRE,2,3,3,3,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1431,57,1866,DA,Fall,PRE,5,5,5,3,4290,DM,Fall,PRE,5,5,5,3,False,False,True,False,False,1 rating identik
+1431,59,1871,DA,Fall,PRE,1,3,4,3,4295,DM,Fall,PRE,2,3,3,3,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1431,60,1867,DA,Fall,PRE,5,4,5,3,4291,DM,Fall,PRE,5,4,4,3,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1432,47,1897,DA,Fall,PRE,4,4,2,3,4377,DM,Fall,PRE,4,2,3,3,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1432,67,1900,DA,Fall,PRE,1,2,2,3,4386,DM,Fall,PRE,1,1,1,2,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1432,69,1898,DA,Fall,PRE,4,4,4,3,4378,DM,Fall,PRE,4,3,3,4,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1438,25,639,DA,Spring,PRE,4,4,4,4,3755,DM,Spring,PRE,4,4,4,4,False,False,True,False,False,1 rating identik
+1438,49,640,DA,Spring,PRE,4,4,4,4,3756,DM,Spring,PRE,4,4,4,4,False,False,True,False,False,1 rating identik
+1438,59,641,DA,Spring,PRE,4,4,4,4,3757,DM,Spring,PRE,4,4,4,4,False,False,True,False,False,1 rating identik
+1439,26,1271,DA,Spring,PRE,5,5,5,4,4017,DM,Fall,PRE,2,5,5,5,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1451,25,913,DA,Spring,PRE,4,4,3,3,4496,DM,Fall,PRE,5,5,4,4,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1451,29,920,DA,Spring,PRE,2,4,3,4,4504,DM,Fall,PRE,2,3,2,4,True,False,False,False,True,"4 semester beda, lockdown sama, rating beda"
+1451,36,915,DA,Spring,PRE,4,3,3,4,4498,DM,Fall,PRE,5,5,5,4,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1451,40,916,DA,Spring,PRE,5,5,5,3,4499,DM,Fall,PRE,4,5,4,5,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1451,49,917,DA,Spring,PRE,4,4,3,4,4500,DM,Fall,PRE,4,5,5,4,True,False,False,False,True,"4 semester beda, lockdown sama, rating beda"
+1454,30,945,DA,Fall,PRE,3,3,3,2,4526,DM,Fall,PRE,5,5,5,5,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1454,36,946,DA,Fall,PRE,3,3,3,2,4537,DM,Fall,PRE,1,1,1,1,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1454,66,944,DA,Fall,PRE,5,5,5,4,4535,DM,Fall,PRE,5,4,5,5,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1457,25,998,DA,Fall,PRE,5,5,4,5,4574,DM,Fall,PRE,5,4,5,5,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1457,34,1002,DA,Fall,PRE,4,5,3,5,4575,DM,Fall,PRE,5,5,4,4,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1457,35,1003,DA,Fall,PRE,5,4,3,5,4576,DM,Fall,PRE,5,5,5,5,False,False,False,False,True,"3 semester & lockdown sama, rating beda"
+1457,58,1011,DA,Fall,PRE,4,5,4,5,4577,DM,Fall,PRE,1,2,3,2,False,False,False,True,True,"3 semester & lockdown sama, rating beda"
+1459,25,137,DA,Fall,PRE,4,4,5,3,4142,DM,Spring,PRE,4,3,4,4,True,False,False,False,True,"4 semester beda, lockdown sama, rating beda"
+1459,39,138,DA,Fall,PRE,5,5,4,4,4145,DM,Spring,PRE,5,5,4,5,True,False,False,False,True,"4 semester beda, lockdown sama, rating beda"
+1459,64,142,DA,Fall,PRE,2,1,1,2,4147,DM,Spring,PRE,5,3,5,4,True,False,False,True,True,"4 semester beda, lockdown sama, rating beda"
+1459,69,139,DA,Fall,PRE,5,4,5,5,4148,DM,Spring,PRE,5,5,4,3,True,False,False,False,True,"4 semester beda, lockdown sama, rating beda"
+1461,21,664,DA,Spring,PRE,5,5,3,3,3780,DM,Spring,PRE,5,5,3,3,False,False,True,False,False,1 rating identik
+1461,37,665,DA,Spring,PRE,4,4,4,4,3781,DM,Spring,PRE,4,4,4,4,False,False,True,False,False,1 rating identik
+1461,38,667,DA,Spring,PRE,2,2,3,3,3783,DM,Spring,PRE,2,2,3,3,False,False,True,False,False,1 rating identik
+1461,64,668,DA,Spring,PRE,2,2,2,3,3784,DM,Spring,PRE,2,2,2,3,False,False,True,False,False,1 rating identik
+1461,65,666,DA,Spring,PRE,4,5,4,4,3782,DM,Spring,PRE,4,5,4,4,False,False,True,False,False,1 rating identik
+1461,68,669,DA,Spring,PRE,2,2,3,3,3785,DM,Spring,PRE,2,2,3,3,False,False,True,False,False,1 rating identik
+1468,21,777,DA,Spring,PRE,4,4,4,4,3893,DM,Spring,PRE,4,4,4,4,False,False,True,False,False,1 rating identik
+1468,23,780,DA,Spring,PRE,1,1,3,2,3896,DM,Spring,PRE,1,1,3,2,False,False,True,False,False,1 rating identik
+1468,31,778,DA,Spring,PRE,5,5,5,4,3894,DM,Spring,PRE,5,5,5,4,False,False,True,False,False,1 rating identik
+1468,57,781,DA,Spring,PRE,2,2,3,2,3897,DM,Spring,PRE,2,2,3,2,False,False,True,False,False,1 rating identik
+1468,62,779,DA,Spring,PRE,5,5,5,4,3895,DM,Spring,PRE,5,5,5,4,False,False,True,False,False,1 rating identik
+1468,64,782,DA,Spring,PRE,2,1,3,2,3898,DM,Spring,PRE,2,1,3,2,False,False,True,False,False,1 rating identik
+1472,21,678,DA,Spring,PRE,4,4,4,5,3794,DM,Spring,PRE,4,4,4,5,False,False,True,False,False,1 rating identik
+1472,23,679,DA,Spring,PRE,4,3,3,3,3795,DM,Spring,PRE,4,3,3,3,False,False,True,False,False,1 rating identik
+1472,24,688,DA,Spring,PRE,2,1,1,3,3804,DM,Spring,PRE,2,1,1,3,False,False,True,False,False,1 rating identik
+1472,30,680,DA,Spring,PRE,3,3,3,3,3796,DM,Spring,PRE,3,3,3,3,False,False,True,False,False,1 rating identik
+1472,32,681,DA,Spring,PRE,5,4,4,4,3797,DM,Spring,PRE,5,4,4,4,False,False,True,False,False,1 rating identik
+1472,36,689,DA,Spring,PRE,2,3,2,3,3805,DM,Spring,PRE,2,3,2,3,False,False,True,False,False,1 rating identik
+1472,38,682,DA,Spring,PRE,5,5,5,5,3798,DM,Spring,PRE,5,5,5,5,False,False,True,False,False,1 rating identik
+1472,40,683,DA,Spring,PRE,5,5,5,5,3799,DM,Spring,PRE,5,5,5,5,False,False,True,False,False,1 rating identik
+1472,44,690,DA,Spring,PRE,3,3,3,3,3806,DM,Spring,PRE,3,3,3,3,False,False,True,False,False,1 rating identik
+1472,56,684,DA,Spring,PRE,4,4,3,3,3800,DM,Spring,PRE,4,4,3,3,False,False,True,False,False,1 rating identik
+1472,63,685,DA,Spring,PRE,3,4,3,3,3801,DM,Spring,PRE,3,4,3,3,False,False,True,False,False,1 rating identik
+1472,66,686,DA,Spring,PRE,4,4,4,4,3802,DM,Spring,PRE,4,4,4,4,False,False,True,False,False,1 rating identik
+1472,67,687,DA,Spring,PRE,4,4,4,4,3803,DM,Spring,PRE,4,4,4,4,False,False,True,False,False,1 rating identik

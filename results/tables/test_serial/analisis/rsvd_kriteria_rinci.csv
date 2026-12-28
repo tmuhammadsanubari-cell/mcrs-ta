@@ -1,0 +1,211 @@
+dataset,p,seed,imputasi,kriteria,mae
+itmrec,0.1,42,Tanpa imputasi,App,0.9512181375803964
+itmrec,0.1,42,Tanpa imputasi,Data,0.9005718528619531
+itmrec,0.1,42,Tanpa imputasi,Ease,0.815912778986754
+itmrec,0.1,42,RNB,App,0.9522253337887437
+itmrec,0.1,42,RNB,Data,0.8923590074351653
+itmrec,0.1,42,RNB,Ease,0.8216118925887134
+itmrec,0.1,7,Tanpa imputasi,App,0.9734939112616839
+itmrec,0.1,7,Tanpa imputasi,Data,0.9049502666800145
+itmrec,0.1,7,Tanpa imputasi,Ease,0.8232692272109245
+itmrec,0.1,7,RNB,App,0.9733028860645256
+itmrec,0.1,7,RNB,Data,0.9132616433031115
+itmrec,0.1,7,RNB,Ease,0.8217249184380021
+itmrec,0.1,123,Tanpa imputasi,App,0.9477481795929207
+itmrec,0.1,123,Tanpa imputasi,Data,0.9072377994534859
+itmrec,0.1,123,Tanpa imputasi,Ease,0.8095822691452494
+itmrec,0.1,123,RNB,App,0.9419259415772863
+itmrec,0.1,123,RNB,Data,0.9052000465165485
+itmrec,0.1,123,RNB,Ease,0.8146093827908973
+itmrec,0.1,2024,Tanpa imputasi,App,0.935604357169222
+itmrec,0.1,2024,Tanpa imputasi,Data,0.8782769920710353
+itmrec,0.1,2024,Tanpa imputasi,Ease,0.7894449556963424
+itmrec,0.1,2024,RNB,App,0.9364537586744539
+itmrec,0.1,2024,RNB,Data,0.870349903211401
+itmrec,0.1,2024,RNB,Ease,0.7944277997975604
+itmrec,0.1,2026,Tanpa imputasi,App,0.9786248099670277
+itmrec,0.1,2026,Tanpa imputasi,Data,0.951544587044131
+itmrec,0.1,2026,Tanpa imputasi,Ease,0.840463772863753
+itmrec,0.1,2026,RNB,App,0.9848102496139706
+itmrec,0.1,2026,RNB,Data,0.941545724212928
+itmrec,0.1,2026,RNB,Ease,0.8403416069071584
+itmrec,0.3,42,Tanpa imputasi,App,0.9494517035469634
+itmrec,0.3,42,Tanpa imputasi,Data,0.9175589919427436
+itmrec,0.3,42,Tanpa imputasi,Ease,0.8241213268436312
+itmrec,0.3,42,RNB,App,0.9552566496758821
+itmrec,0.3,42,RNB,Data,0.8942280086052459
+itmrec,0.3,42,RNB,Ease,0.8318486345938993
+itmrec,0.3,7,Tanpa imputasi,App,0.9802549706467182
+itmrec,0.3,7,Tanpa imputasi,Data,0.9175938584457031
+itmrec,0.3,7,Tanpa imputasi,Ease,0.8251185946598991
+itmrec,0.3,7,RNB,App,0.9746670224948665
+itmrec,0.3,7,RNB,Data,0.925388433703219
+itmrec,0.3,7,RNB,Ease,0.8289334217196263
+itmrec,0.3,123,Tanpa imputasi,App,0.9511650293302226
+itmrec,0.3,123,Tanpa imputasi,Data,0.9180719960835195
+itmrec,0.3,123,Tanpa imputasi,Ease,0.8237115921101652
+itmrec,0.3,123,RNB,App,0.9455292925159852
+itmrec,0.3,123,RNB,Data,0.9126886492830292
+itmrec,0.3,123,RNB,Ease,0.8209602261521607
+itmrec,0.3,2024,Tanpa imputasi,App,0.9432406066298581
+itmrec,0.3,2024,Tanpa imputasi,Data,0.895815017966065
+itmrec,0.3,2024,Tanpa imputasi,Ease,0.7950637735335891
+itmrec,0.3,2024,RNB,App,0.9348674291312101
+itmrec,0.3,2024,RNB,Data,0.8714981964330905
+itmrec,0.3,2024,RNB,Ease,0.8019933303554942
+itmrec,0.3,2026,Tanpa imputasi,App,0.9912558648927684
+itmrec,0.3,2026,Tanpa imputasi,Data,0.9583848523205799
+itmrec,0.3,2026,Tanpa imputasi,Ease,0.8552136785886487
+itmrec,0.3,2026,RNB,App,0.984877492326732
+itmrec,0.3,2026,RNB,Data,0.9464243173362323
+itmrec,0.3,2026,RNB,Ease,0.8393500928173856
+itmrec,0.5,42,Tanpa imputasi,App,0.9625727712042478
+itmrec,0.5,42,Tanpa imputasi,Data,0.9307664338671274
+itmrec,0.5,42,Tanpa imputasi,Ease,0.8555261501375296
+itmrec,0.5,42,RNB,App,0.9607880435559988
+itmrec,0.5,42,RNB,Data,0.8957303326113968
+itmrec,0.5,42,RNB,Ease,0.8461234400409192
+itmrec,0.5,7,Tanpa imputasi,App,0.9897586941287058
+itmrec,0.5,7,Tanpa imputasi,Data,0.9186090082475911
+itmrec,0.5,7,Tanpa imputasi,Ease,0.8389752324305629
+itmrec,0.5,7,RNB,App,0.9807951915864237
+itmrec,0.5,7,RNB,Data,0.9249107328615234
+itmrec,0.5,7,RNB,Ease,0.8474142203709596
+itmrec,0.5,123,Tanpa imputasi,App,0.9587680703355207
+itmrec,0.5,123,Tanpa imputasi,Data,0.9124521275801857
+itmrec,0.5,123,Tanpa imputasi,Ease,0.84664008121797
+itmrec,0.5,123,RNB,App,0.9439238786332699
+itmrec,0.5,123,RNB,Data,0.9209071842324205
+itmrec,0.5,123,RNB,Ease,0.8422870164556963
+itmrec,0.5,2024,Tanpa imputasi,App,0.9540327073642841
+itmrec,0.5,2024,Tanpa imputasi,Data,0.9135898339266185
+itmrec,0.5,2024,Tanpa imputasi,Ease,0.8148601168192524
+itmrec,0.5,2024,RNB,App,0.9357241426293589
+itmrec,0.5,2024,RNB,Data,0.8851931173974297
+itmrec,0.5,2024,RNB,Ease,0.8242950419734685
+itmrec,0.5,2026,Tanpa imputasi,App,0.9940656001675873
+itmrec,0.5,2026,Tanpa imputasi,Data,0.9717912655899328
+itmrec,0.5,2026,Tanpa imputasi,Ease,0.8567253151487111
+itmrec,0.5,2026,RNB,App,0.9849608801431985
+itmrec,0.5,2026,RNB,Data,0.9601616382950818
+itmrec,0.5,2026,RNB,Ease,0.8651403293387259
+opentable,0.1,42,Tanpa imputasi,Food,0.6761108321534826
+opentable,0.1,42,Tanpa imputasi,Service,0.758985044604199
+opentable,0.1,42,Tanpa imputasi,Ambience,0.677257082038439
+opentable,0.1,42,Tanpa imputasi,Value,0.7823550044569604
+opentable,0.1,42,RNB + CT + NB,Food,0.6810263606835766
+opentable,0.1,42,RNB + CT + NB,Service,0.7588212215264308
+opentable,0.1,42,RNB + CT + NB,Ambience,0.6773495539813775
+opentable,0.1,42,RNB + CT + NB,Value,0.7664736015227754
+opentable,0.1,7,Tanpa imputasi,Food,0.7034053363611478
+opentable,0.1,7,Tanpa imputasi,Service,0.7580076204635672
+opentable,0.1,7,Tanpa imputasi,Ambience,0.6948400487336722
+opentable,0.1,7,Tanpa imputasi,Value,0.7830666055012041
+opentable,0.1,7,RNB + CT + NB,Food,0.7061384249098978
+opentable,0.1,7,RNB + CT + NB,Service,0.7592560109266093
+opentable,0.1,7,RNB + CT + NB,Ambience,0.6881625377308589
+opentable,0.1,7,RNB + CT + NB,Value,0.7791238361571753
+opentable,0.1,123,Tanpa imputasi,Food,0.6714322162672104
+opentable,0.1,123,Tanpa imputasi,Service,0.7889948630177159
+opentable,0.1,123,Tanpa imputasi,Ambience,0.686789355933619
+opentable,0.1,123,Tanpa imputasi,Value,0.7579848062952568
+opentable,0.1,123,RNB + CT + NB,Food,0.6766872392220458
+opentable,0.1,123,RNB + CT + NB,Service,0.7846855641912712
+opentable,0.1,123,RNB + CT + NB,Ambience,0.6781913392078687
+opentable,0.1,123,RNB + CT + NB,Value,0.7602520497133617
+opentable,0.1,2024,Tanpa imputasi,Food,0.6690439732539517
+opentable,0.1,2024,Tanpa imputasi,Service,0.7378623268290216
+opentable,0.1,2024,Tanpa imputasi,Ambience,0.6888433201142411
+opentable,0.1,2024,Tanpa imputasi,Value,0.7631046773413103
+opentable,0.1,2024,RNB + CT + NB,Food,0.6763966634053182
+opentable,0.1,2024,RNB + CT + NB,Service,0.7453594229758354
+opentable,0.1,2024,RNB + CT + NB,Ambience,0.6834955968796291
+opentable,0.1,2024,RNB + CT + NB,Value,0.7603135992187222
+opentable,0.1,2026,Tanpa imputasi,Food,0.6748935209883791
+opentable,0.1,2026,Tanpa imputasi,Service,0.7632245570995936
+opentable,0.1,2026,Tanpa imputasi,Ambience,0.6877478798721158
+opentable,0.1,2026,Tanpa imputasi,Value,0.7594011875228639
+opentable,0.1,2026,RNB + CT + NB,Food,0.6729637790577492
+opentable,0.1,2026,RNB + CT + NB,Service,0.7638844608158352
+opentable,0.1,2026,RNB + CT + NB,Ambience,0.681871035849525
+opentable,0.1,2026,RNB + CT + NB,Value,0.7558226049721595
+opentable,0.3,42,Tanpa imputasi,Food,0.6764183260603074
+opentable,0.3,42,Tanpa imputasi,Service,0.7660075591530366
+opentable,0.3,42,Tanpa imputasi,Ambience,0.6852879370021795
+opentable,0.3,42,Tanpa imputasi,Value,0.7758096705557723
+opentable,0.3,42,RNB + CT + NB,Food,0.6888073628089718
+opentable,0.3,42,RNB + CT + NB,Service,0.7609758263227666
+opentable,0.3,42,RNB + CT + NB,Ambience,0.6742896586953868
+opentable,0.3,42,RNB + CT + NB,Value,0.7630947679382848
+opentable,0.3,7,Tanpa imputasi,Food,0.7038395098299186
+opentable,0.3,7,Tanpa imputasi,Service,0.7572369718195749
+opentable,0.3,7,Tanpa imputasi,Ambience,0.7051572832694121
+opentable,0.3,7,Tanpa imputasi,Value,0.7864109930985613
+opentable,0.3,7,RNB + CT + NB,Food,0.7081252121685139
+opentable,0.3,7,RNB + CT + NB,Service,0.7596123332373667
+opentable,0.3,7,RNB + CT + NB,Ambience,0.6912665882030743
+opentable,0.3,7,RNB + CT + NB,Value,0.7782266818607713
+opentable,0.3,123,Tanpa imputasi,Food,0.6763131199479425
+opentable,0.3,123,Tanpa imputasi,Service,0.7987668690407553
+opentable,0.3,123,Tanpa imputasi,Ambience,0.6870365380646181
+opentable,0.3,123,Tanpa imputasi,Value,0.7579069529920524
+opentable,0.3,123,RNB + CT + NB,Food,0.6827799552832886
+opentable,0.3,123,RNB + CT + NB,Service,0.7879508163571944
+opentable,0.3,123,RNB + CT + NB,Ambience,0.6725966697348407
+opentable,0.3,123,RNB + CT + NB,Value,0.7528324630112494
+opentable,0.3,2024,Tanpa imputasi,Food,0.6703623779036889
+opentable,0.3,2024,Tanpa imputasi,Service,0.7473344696629262
+opentable,0.3,2024,Tanpa imputasi,Ambience,0.6880925080389256
+opentable,0.3,2024,Tanpa imputasi,Value,0.7670300827478097
+opentable,0.3,2024,RNB + CT + NB,Food,0.6813481303330795
+opentable,0.3,2024,RNB + CT + NB,Service,0.7412819755343907
+opentable,0.3,2024,RNB + CT + NB,Ambience,0.6789084559998457
+opentable,0.3,2024,RNB + CT + NB,Value,0.7564470771976192
+opentable,0.3,2026,Tanpa imputasi,Food,0.679737297479893
+opentable,0.3,2026,Tanpa imputasi,Service,0.7664775616103026
+opentable,0.3,2026,Tanpa imputasi,Ambience,0.6892195341110094
+opentable,0.3,2026,Tanpa imputasi,Value,0.7662232508956128
+opentable,0.3,2026,RNB + CT + NB,Food,0.676626630765753
+opentable,0.3,2026,RNB + CT + NB,Service,0.7641568703394227
+opentable,0.3,2026,RNB + CT + NB,Ambience,0.6796096429823493
+opentable,0.3,2026,RNB + CT + NB,Value,0.7549904214442082
+opentable,0.5,42,Tanpa imputasi,Food,0.6820771570334958
+opentable,0.5,42,Tanpa imputasi,Service,0.7645334839588529
+opentable,0.5,42,Tanpa imputasi,Ambience,0.6944863012911937
+opentable,0.5,42,Tanpa imputasi,Value,0.7774483586238483
+opentable,0.5,42,RNB + CT + NB,Food,0.6931652925950149
+opentable,0.5,42,RNB + CT + NB,Service,0.7732983415219411
+opentable,0.5,42,RNB + CT + NB,Ambience,0.6748921962501157
+opentable,0.5,42,RNB + CT + NB,Value,0.7626519494259895
+opentable,0.5,7,Tanpa imputasi,Food,0.7079700541206271
+opentable,0.5,7,Tanpa imputasi,Service,0.7559329502600297
+opentable,0.5,7,Tanpa imputasi,Ambience,0.7139338522881058
+opentable,0.5,7,Tanpa imputasi,Value,0.792039960991489
+opentable,0.5,7,RNB + CT + NB,Food,0.7161412071695985
+opentable,0.5,7,RNB + CT + NB,Service,0.7628648391835398
+opentable,0.5,7,RNB + CT + NB,Ambience,0.6951571830569986
+opentable,0.5,7,RNB + CT + NB,Value,0.7794030866984121
+opentable,0.5,123,Tanpa imputasi,Food,0.6850069814486592
+opentable,0.5,123,Tanpa imputasi,Service,0.810715108797169
+opentable,0.5,123,Tanpa imputasi,Ambience,0.6929914421245151
+opentable,0.5,123,Tanpa imputasi,Value,0.7778019992833308
+opentable,0.5,123,RNB + CT + NB,Food,0.6854132884131817
+opentable,0.5,123,RNB + CT + NB,Service,0.7868435627915535
+opentable,0.5,123,RNB + CT + NB,Ambience,0.6673243844402508
+opentable,0.5,123,RNB + CT + NB,Value,0.7497178946511641
+opentable,0.5,2024,Tanpa imputasi,Food,0.6685637263858518
+opentable,0.5,2024,Tanpa imputasi,Service,0.761307190647871
+opentable,0.5,2024,Tanpa imputasi,Ambience,0.6939918486969789
+opentable,0.5,2024,Tanpa imputasi,Value,0.774708838834353
+opentable,0.5,2024,RNB + CT + NB,Food,0.6829719137111324
+opentable,0.5,2024,RNB + CT + NB,Service,0.7417805290012224
+opentable,0.5,2024,RNB + CT + NB,Ambience,0.6779143730640441
+opentable,0.5,2024,RNB + CT + NB,Value,0.7566069942656681
+opentable,0.5,2026,Tanpa imputasi,Food,0.6916740622141788
+opentable,0.5,2026,Tanpa imputasi,Service,0.7758479771336326
+opentable,0.5,2026,Tanpa imputasi,Ambience,0.6913245659276279
+opentable,0.5,2026,Tanpa imputasi,Value,0.762490581077982
+opentable,0.5,2026,RNB + CT + NB,Food,0.6832454331473836
+opentable,0.5,2026,RNB + CT + NB,Service,0.7623466193477099
+opentable,0.5,2026,RNB + CT + NB,Ambience,0.6783946157804993
+opentable,0.5,2026,RNB + CT + NB,Value,0.7481448282931354

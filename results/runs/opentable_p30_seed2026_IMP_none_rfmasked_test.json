@@ -1,0 +1,299 @@
+{
+  "meta": {
+    "dataset": "opentable",
+    "p_miss": 0.3,
+    "seed": 2026,
+    "config": "IMP_none_rfmasked",
+    "spec": {
+      "imputation": "none",
+      "aggregation": "rf",
+      "rf": {
+        "train_features": "masked"
+      }
+    },
+    "stage": "test",
+    "criteria": [
+      "Food",
+      "Service",
+      "Ambience",
+      "Value"
+    ],
+    "created": "2026-12-14T14:04:40",
+    "source": "model tersimpan (simpan-model), tanpa training ulang",
+    "model_file": "opentable_p30_seed2026_IMP_none_rfmasked_model.joblib",
+    "model_created": "2026-12-14T14:03:31",
+    "val_run": "opentable_p30_seed2026_IMP_none_rfmasked_val",
+    "versions": {
+      "python": "3.13.16",
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "scikit-surprise": "1.1.5"
+    },
+    "model_versions": {
+      "python": "3.13.16",
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "scikit-surprise": "1.1.5"
+    },
+    "rnb_settings": {
+      "alpha": 1.0,
+      "theta_grid": [
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9
+      ],
+      "fallback": "nb",
+      "order_rule": "corr_overall"
+    },
+    "rsvd_settings": {
+      "n_epochs": 20,
+      "biased": true,
+      "grid": {
+        "n_factors": [
+          20,
+          50,
+          100
+        ],
+        "lr_all": [
+          0.005,
+          0.01
+        ],
+        "reg_all": [
+          0.02,
+          0.05,
+          0.1
+        ]
+      }
+    },
+    "rf_settings": {
+      "selection_metric": "macro_f1",
+      "train_features": "masked",
+      "round_inputs": false,
+      "oof_folds": 5,
+      "n_jobs": -1,
+      "grid": {
+        "n_estimators": [
+          50,
+          100,
+          200
+        ],
+        "max_depth": [
+          10,
+          20,
+          null
+        ],
+        "min_samples_split": [
+          2,
+          5,
+          10
+        ],
+        "class_weight": [
+          null
+        ]
+      }
+    }
+  },
+  "criteria_order": null,
+  "order_scores": null,
+  "theta": null,
+  "theta_table": null,
+  "rsvd": {
+    "best_params": {
+      "Food": {
+        "lr_all": 0.005,
+        "n_factors": 20,
+        "reg_all": 0.02
+      },
+      "Service": {
+        "lr_all": 0.005,
+        "n_factors": 20,
+        "reg_all": 0.02
+      },
+      "Ambience": {
+        "lr_all": 0.01,
+        "n_factors": 50,
+        "reg_all": 0.05
+      },
+      "Value": {
+        "lr_all": 0.005,
+        "n_factors": 20,
+        "reg_all": 0.02
+      }
+    },
+    "tuning": null
+  },
+  "rf": {
+    "best_params": {
+      "class_weight": null,
+      "max_depth": 10,
+      "min_samples_split": 2,
+      "n_estimators": 200
+    },
+    "train_features": "masked",
+    "round_inputs": false
+  },
+  "metrics": {
+    "imputation": {},
+    "criteria": {
+      "val": {
+        "Food": {
+          "mae": 0.6964581422691484
+        },
+        "Service": {
+          "mae": 0.7701341867820353
+        },
+        "Ambience": {
+          "mae": 0.6896419010804712
+        },
+        "Value": {
+          "mae": 0.7769728066574597
+        }
+      },
+      "test": {
+        "Food": {
+          "mae": 0.679737297479893,
+          "mae_known": 0.6768565555987371,
+          "mae_unknown": 0.7007792381770309
+        },
+        "Service": {
+          "mae": 0.7664775616103026,
+          "mae_known": 0.7684688068176004,
+          "mae_unknown": 0.751932814009171
+        },
+        "Ambience": {
+          "mae": 0.6892195341110094,
+          "mae_known": 0.6763054722456654,
+          "mae_unknown": 0.7835483338230872
+        },
+        "Value": {
+          "mae": 0.7662232508956128,
+          "mae_known": 0.760954213227413,
+          "mae_unknown": 0.8047101347328987
+        },
+        "_share_unknown_pairs": 0.12041884816753927
+      }
+    },
+    "overall": {
+      "val": {
+        "mae": 0.6366492146596858,
+        "mae_class": 0.6366492146596858,
+        "macro_f1": 0.20673039292724793,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            13,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            28,
+            18
+          ],
+          [
+            0,
+            0,
+            1,
+            58,
+            37
+          ],
+          [
+            0,
+            0,
+            2,
+            103,
+            85
+          ],
+          [
+            0,
+            0,
+            2,
+            220,
+            384
+          ]
+        ],
+        "labels": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "binary_macro_f1_t3": 0.48294531672983215,
+        "binary_macro_f1_kelas_t3": 0.48294531672983215,
+        "binary_macro_f1_t4": 0.45970580839829017,
+        "binary_macro_f1_kelas_t4": 0.45970580839829017
+      },
+      "test": {
+        "mae": 0.631413612565445,
+        "mae_class": 0.631413612565445,
+        "macro_f1": 0.2072267412854385,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            12,
+            5
+          ],
+          [
+            0,
+            0,
+            1,
+            29,
+            16
+          ],
+          [
+            0,
+            0,
+            0,
+            53,
+            43
+          ],
+          [
+            0,
+            0,
+            0,
+            107,
+            82
+          ],
+          [
+            0,
+            0,
+            2,
+            215,
+            390
+          ]
+        ],
+        "labels": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "binary_macro_f1_t3": 0.48294531672983215,
+        "binary_macro_f1_kelas_t3": 0.48294531672983215,
+        "binary_macro_f1_t4": 0.4604062491171568,
+        "binary_macro_f1_kelas_t4": 0.4604062491171568
+      }
+    }
+  },
+  "timings": {
+    "imputation_tuning_s": 2.00001522898674e-07,
+    "imputation_fit_s": 0.00016039999900385737,
+    "rsvd_s": 2.1995990999857895,
+    "aggregation_s": 7.690598899993347,
+    "total_s": 9.90979380000499,
+    "test_eval_s": 0.12185150000732392
+  }
+}

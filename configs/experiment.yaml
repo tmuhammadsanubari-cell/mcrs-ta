@@ -1,0 +1,149 @@
+# Konfigurasi eksperimen TA: MCRS dengan RNB + confidence thresholding (CT)
+# dan agregasi Random Forest. Semua modul di src/ membaca nilai dari file ini;
+# ubah nilai di sini, bukan di kode.
+
+experiment:
+  seeds: [42, 7, 123, 2024, 2026]
+  p_miss: [0.1, 0.3, 0.5]
+  # Ubah ke true HANYA setelah semua pilihan final dan di-commit dengan tag git
+  # (misalnya `final-config`). Selama false, evaluasi test set ditolak.
+  locked: true
+
+paths:
+  processed: data/processed
+  masked: data/masked
+  runs: results/runs
+  models: results/models          # model tersimpan untuk uji test (simpan-model), tidak di-commit
+  tables: results/tables
+  figures: results/figures
+
+rating:
+  min: 1
+  max: 5
+
+split:
+  train: 0.70
+  val: 0.15
+  test: 0.15
+  stratify: true          # stratifikasi berdasarkan overall rating
+
+# File CSV hasil pembersihan di data/processed/. Satu baris = satu ulasan.
+datasets:
+  opentable:
+    file: opentable.csv
+    user_col: user_id
+    item_col: item_id
+    overall_col: overall
+    criteria: [Food, Service, Ambience, Value]
+  itmrec:
+    file: itmrec.csv
+    user_col: user_id
+    item_col: item_id
+    overall_col: overall
+    criteria: [App, Data, Ease]
+
+rnb:
+  alpha: 1.0                       # smoothing CategoricalNB
+  theta_grid: [0.70, 0.75, 0.80, 0.85, 0.90]
+  fallback: nb                     # mean_rounded | mode | mean | user_mean | nb
+  order_rule: corr_overall         # sparsity | corr_overall
+
+rsvd:
+  n_epochs: 20
+  biased: true
+  grid:
+    n_factors: [20, 50, 100]
+    lr_all: [0.005, 0.01]
+    reg_all: [0.02, 0.05, 0.1]
+
+rf:
+  selection_metric: macro_f1       # macro_f1 | mae
+  train_features: imputed          # imputed | masked | original | rsvd_oof
+  round_inputs: false              # true: prediksi RSVD dibulatkan (0,5 ke atas) sebelum masuk RF
+  oof_folds: 5                     # dipakai bila train_features = rsvd_oof
+  n_jobs: -1                       # pakai semua core CPU
+  grid:
+    n_estimators: [50, 100, 200]
+    max_depth: [10, 20, null]
+    min_samples_split: [2, 5, 10]
+    class_weight: [null]           # contoh: [null, balanced]
+
+# imputation: none | mean | nb | rnb | rnb_ct | nb_ct
+# aggregation: mean | rf
+# rnb (opsional): menimpa pengaturan rnb di atas untuk konfigurasi itu saja
+# rsvd (opsional): sama, untuk pengaturan rsvd (grid diganti utuh, bukan digabung)
+# rf (opsional): sama, untuk pengaturan rf (grid diganti utuh, bukan digabung)
+#
+# B1 dan Usulan memakai prediksi NB sebagai cadangan CT.
+# Versi lama memakai mean_rounded (commit d82dc65).
+# RF dilatih dari hasil imputasi data latih (imputed).
+# Versi lama B2, Usulan, dan Usulan_ctmean menggunakan rating sebelum masking (original, commit e28d6f7).
+configs:
+  B0:       {imputation: rnb,    aggregation: mean}
+  B1:       {imputation: rnb_ct, aggregation: mean}
+  B2:       {imputation: rnb,    aggregation: rf}
+  Usulan:   {imputation: rnb_ct, aggregation: rf}
+  # Pembanding imputasi dari [4], dengan agregasi mean
+  IMP_none: {imputation: none,   aggregation: mean}
+  IMP_mean: {imputation: mean,   aggregation: mean}
+  IMP_nb:   {imputation: nb,     aggregation: mean}
+  # Tanpa imputasi. RSVD dilatih dari sel teramati dan RF dari rating sebelum masking.
+  # Nilai original dipertahankan untuk mereproduksi hasil lama.
+  IMP_none_rf: {imputation: none, aggregation: rf, rf: {train_features: original}}
+  # Tanpa imputasi + RF (Bab 4.2.2). RSVD dilatih dari sel teramati, RF dilatih
+  # dari data train yang masih mengandung NaN. Ditambahkan setelah konfigurasi dikunci dan diuji bersama
+  # IMP_none lewat simpan-model dan uji (tag final-config-tanpa-imputasi). Konfigurasi lain tidak berubah.
+  IMP_none_rfmasked: {imputation: none, aggregation: rf, rf: {train_features: masked}}
+  # Varian proposal (CT dengan cadangan rata-rata global dibulatkan), pembanding "rancangan awal".
+  B1_ctmean:     {imputation: rnb_ct, aggregation: mean, rnb: {fallback: mean_rounded}}
+  Usulan_ctmean: {imputation: rnb_ct, aggregation: rf,   rnb: {fallback: mean_rounded}}
+  # Prediksi RSVD dibulatkan sebelum masuk RF. Hanya untuk validation.
+  # RF memakai rating sebelum masking (original), sama dengan pembanding B2 dan Usulan pada commit e28d6f7.
+  B2_round:          {imputation: rnb,    aggregation: rf, rf: {round_inputs: true, train_features: original}}
+  Usulan_round:      {imputation: rnb_ct, aggregation: rf, rf: {round_inputs: true, train_features: original}}
+  IMP_none_rf_round: {imputation: none,   aggregation: rf, rf: {round_inputs: true, train_features: original}}
+  # RF dilatih dari data yang masih mengandung NaN setelah masking.
+  # Imputasi dan RSVD sama dengan konfigurasi tanpa akhiran _rfmasked.
+  B2_rfmasked:            {imputation: rnb,    aggregation: rf, rf: {train_features: masked}}
+  Usulan_rfmasked:        {imputation: rnb_ct, aggregation: rf, rf: {train_features: masked}}
+  Usulan_ctmean_rfmasked: {imputation: rnb_ct, aggregation: rf, rnb: {fallback: mean_rounded}, rf: {train_features: masked}}
+  # Varian cadangan CT.
+  # Hanya untuk validation; pembandingnya B1 (cadangan mean_rounded), B0, dan IMP_nb.
+  # IMP_rnbct_nb setara dengan B1 dan masih dipakai di notebook 03 dan 04.
+  IMP_rnbct_user: {imputation: rnb_ct, aggregation: mean, rnb: {fallback: user_mean}}
+  IMP_rnbct_nb:   {imputation: rnb_ct, aggregation: mean, rnb: {fallback: nb}}
+  IMP_nbct_user:  {imputation: nb_ct,  aggregation: mean, rnb: {fallback: user_mean}}
+  # Usulan_nb memakai cadangan NB dan RF dari hasil imputasi data latih (proposal 3.9).
+  # Konfigurasi ini setara dengan Usulan dan dipertahankan untuk mereproduksi hasil lama.
+  Usulan_nb:      {imputation: rnb_ct, aggregation: rf,   rnb: {fallback: nb}, rf: {train_features: imputed}}
+  # RF dilatih dari prediksi RSVD out-of-fold agar fitur latih dan uji sama-sama berupa prediksi RSVD.
+  # Hanya untuk validasi. Usulan_oof tetap memakai cadangan mean_rounded.
+  B2_oof:         {imputation: rnb,    aggregation: rf, rf: {train_features: rsvd_oof}}
+  Usulan_oof:     {imputation: rnb_ct, aggregation: rf, rnb: {fallback: mean_rounded}, rf: {train_features: rsvd_oof}}
+  Usulan_nb_oof:  {imputation: rnb_ct, aggregation: rf, rnb: {fallback: nb}, rf: {train_features: rsvd_oof}}
+  # RSVD dengan parameter tetap dari [4], dimensi fitur 50, learning rate 0,1,
+  # tanpa tuning. reg_all dan n_epochs tidak disebut di [4], jadi memakai default Surprise.
+  # Hanya untuk validation; pembandingnya konfigurasi bernama sama tanpa akhiran _rsvdpaper.
+  B0_rsvdpaper:       {imputation: rnb,  aggregation: mean, rsvd: {grid: {n_factors: [50], lr_all: [0.1], reg_all: [0.02]}}}
+  IMP_none_rsvdpaper: {imputation: none, aggregation: mean, rsvd: {grid: {n_factors: [50], lr_all: [0.1], reg_all: [0.02]}}}
+  IMP_mean_rsvdpaper: {imputation: mean, aggregation: mean, rsvd: {grid: {n_factors: [50], lr_all: [0.1], reg_all: [0.02]}}}
+  IMP_nb_rsvdpaper:   {imputation: nb,   aggregation: mean, rsvd: {grid: {n_factors: [50], lr_all: [0.1], reg_all: [0.02]}}}
+
+metrics:
+  binary_thresholds: [3, 4]
+
+stats:
+  n_bootstrap: 1000
+  alpha: 0.05
+  # Kriteria penerimaan hipotesis ditetapkan sebelum pengujian.
+  # Dipakai stats.evaluate_hypotheses. A diharapkan lebih baik dari B; tiap pasangan dinilai terpisah.
+  # Satu setting (dataset x p) memenuhi bila rata-rata 5 seed MAE kelas A < B dan Macro F1 A > B, serta
+  # Wilcoxon (absolute error kelas) signifikan memihak A di >= min_seed_signifikan seed.
+  # Hipotesis diterima untuk satu dataset bila >= min_masking dari 3 tingkat masking memenuhi.
+  hipotesis:
+    min_seed_signifikan: 3
+    min_masking: 2
+    pasangan:
+      H1: [[Usulan, B2], [B1, B0]]   # RQ1: efek CT (cadangan NB) atas RNB, dengan agregasi RF dan mean
+      H2: [[Usulan, B1]]             # RQ2: RF vs mean, imputasi sama
+      H3: [[Usulan, B0]]             # RQ3: sistem usulan vs RNB + mean [4]

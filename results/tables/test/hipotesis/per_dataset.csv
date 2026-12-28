@@ -1,0 +1,9 @@
+hipotesis,A,B,dataset,n_masking_memenuhi,n_masking,diterima
+H1,B1,B0,itmrec,0,3,False
+H1,B1,B0,opentable,0,3,False
+H1,Usulan,B2,itmrec,0,3,False
+H1,Usulan,B2,opentable,1,3,False
+H2,Usulan,B1,itmrec,3,3,True
+H2,Usulan,B1,opentable,3,3,True
+H3,Usulan,B0,itmrec,3,3,True
+H3,Usulan,B0,opentable,2,3,True

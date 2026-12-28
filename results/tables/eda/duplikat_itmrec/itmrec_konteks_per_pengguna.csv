@@ -1,0 +1,30 @@
+konteks_yang_dialami,pengguna
+DA/Fall/PRE,110
+DA/Spring/PRE,46
+DB/Fall/POS,41
+DM/Spring/POS,34
+DM/Fall/PRE,31
+DA/Fall/PRE + DM/Fall/PRE,31
+DA/Spring/PRE + DM/Spring/PRE,28
+DM/Fall/POS,19
+DB/Spring/PRE,18
+DB/Fall/PRE,14
+DA/Fall/PRE + DB/Fall/PRE,13
+DA/Spring/PRE + DM/Fall/PRE,12
+DM/Fall/DUR,11
+DA/Fall/PRE + DM/Spring/PRE,8
+DA/Fall/PRE + DB/Fall/PRE + DM/Spring/PRE,6
+DM/Spring/PRE,6
+DA/Fall/PRE + DB/Fall/PRE + DM/Fall/PRE,5
+DA/Fall/DUR,4
+DA/Fall/DUR + DM/Spring/POS,3
+DA/Fall/PRE + DB/Spring/PRE,3
+DB/Fall/PRE + DM/Spring/PRE,2
+DA/Fall/PRE + DB/Spring/PRE + DM/Spring/PRE,2
+DA/Fall/PRE + DA/Spring/PRE + DM/Spring/PRE,1
+DA/Fall/PRE + DB/Spring/PRE + DM/Fall/PRE,1
+DM/Fall/POS + DM/Spring/DUR,1
+DA/Spring/PRE + DB/Spring/PRE,1
+DA/Fall/PRE + DM/Fall/DUR,1
+DB/Spring/PRE + DM/Spring/PRE,1
+DA/Spring/DUR,1

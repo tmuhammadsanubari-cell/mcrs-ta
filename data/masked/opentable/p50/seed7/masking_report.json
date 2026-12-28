@@ -1,0 +1,14 @@
+{
+  "p_miss": 0.5,
+  "n_rows": 6366,
+  "sc_per_criterion": {
+    "Food": 0.4957587181903864,
+    "Service": 0.48272070373861137,
+    "Ambience": 0.5076971410618913,
+    "Value": 0.5023562676720076
+  },
+  "partial_rows_realized": 0.9349670122525919,
+  "partial_rows_expected": 0.9375,
+  "all_missing_rows": 402,
+  "all_missing_share": 0.06314797360980208
+}

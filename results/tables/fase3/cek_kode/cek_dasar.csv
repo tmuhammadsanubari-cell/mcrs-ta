@@ -1,0 +1,241 @@
+dataset,p,seed,cek,lolos,rincian
+opentable,0.1,42,invarian mean,True,
+opentable,0.1,42,invarian mean_bulat,True,
+opentable,0.1,42,invarian nb,True,
+opentable,0.1,42,invarian rnb,True,
+opentable,0.1,42,urutan RNB = CSV corr Fase 2,True,Food > Service > Value > Ambience | Food > Service > Value > Ambience
+opentable,0.1,42,rho RNB = CSV corr Fase 2,True,
+opentable,0.1,42,NB = RNB di kriteria pertama,True,Food
+opentable,0.1,42,θ = 0: semua prediksi diterima,True,
+opentable,0.1,7,invarian mean,True,
+opentable,0.1,7,invarian mean_bulat,True,
+opentable,0.1,7,invarian nb,True,
+opentable,0.1,7,invarian rnb,True,
+opentable,0.1,7,urutan RNB = CSV corr Fase 2,True,Food > Service > Value > Ambience | Food > Service > Value > Ambience
+opentable,0.1,7,rho RNB = CSV corr Fase 2,True,
+opentable,0.1,7,NB = RNB di kriteria pertama,True,Food
+opentable,0.1,7,θ = 0: semua prediksi diterima,True,
+opentable,0.1,123,invarian mean,True,
+opentable,0.1,123,invarian mean_bulat,True,
+opentable,0.1,123,invarian nb,True,
+opentable,0.1,123,invarian rnb,True,
+opentable,0.1,123,urutan RNB = CSV corr Fase 2,True,Food > Value > Service > Ambience | Food > Value > Service > Ambience
+opentable,0.1,123,rho RNB = CSV corr Fase 2,True,
+opentable,0.1,123,NB = RNB di kriteria pertama,True,Food
+opentable,0.1,123,θ = 0: semua prediksi diterima,True,
+opentable,0.1,2024,invarian mean,True,
+opentable,0.1,2024,invarian mean_bulat,True,
+opentable,0.1,2024,invarian nb,True,
+opentable,0.1,2024,invarian rnb,True,
+opentable,0.1,2024,urutan RNB = CSV corr Fase 2,True,Food > Value > Service > Ambience | Food > Value > Service > Ambience
+opentable,0.1,2024,rho RNB = CSV corr Fase 2,True,
+opentable,0.1,2024,NB = RNB di kriteria pertama,True,Food
+opentable,0.1,2024,θ = 0: semua prediksi diterima,True,
+opentable,0.1,2026,invarian mean,True,
+opentable,0.1,2026,invarian mean_bulat,True,
+opentable,0.1,2026,invarian nb,True,
+opentable,0.1,2026,invarian rnb,True,
+opentable,0.1,2026,urutan RNB = CSV corr Fase 2,True,Food > Service > Value > Ambience | Food > Service > Value > Ambience
+opentable,0.1,2026,rho RNB = CSV corr Fase 2,True,
+opentable,0.1,2026,NB = RNB di kriteria pertama,True,Food
+opentable,0.1,2026,θ = 0: semua prediksi diterima,True,
+opentable,0.3,42,invarian mean,True,
+opentable,0.3,42,invarian mean_bulat,True,
+opentable,0.3,42,invarian nb,True,
+opentable,0.3,42,invarian rnb,True,
+opentable,0.3,42,urutan RNB = CSV corr Fase 2,True,Food > Service > Value > Ambience | Food > Service > Value > Ambience
+opentable,0.3,42,rho RNB = CSV corr Fase 2,True,
+opentable,0.3,42,NB = RNB di kriteria pertama,True,Food
+opentable,0.3,42,θ = 0: semua prediksi diterima,True,
+opentable,0.3,7,invarian mean,True,
+opentable,0.3,7,invarian mean_bulat,True,
+opentable,0.3,7,invarian nb,True,
+opentable,0.3,7,invarian rnb,True,
+opentable,0.3,7,urutan RNB = CSV corr Fase 2,True,Food > Service > Value > Ambience | Food > Service > Value > Ambience
+opentable,0.3,7,rho RNB = CSV corr Fase 2,True,
+opentable,0.3,7,NB = RNB di kriteria pertama,True,Food
+opentable,0.3,7,θ = 0: semua prediksi diterima,True,
+opentable,0.3,123,invarian mean,True,
+opentable,0.3,123,invarian mean_bulat,True,
+opentable,0.3,123,invarian nb,True,
+opentable,0.3,123,invarian rnb,True,
+opentable,0.3,123,urutan RNB = CSV corr Fase 2,True,Food > Value > Service > Ambience | Food > Value > Service > Ambience
+opentable,0.3,123,rho RNB = CSV corr Fase 2,True,
+opentable,0.3,123,NB = RNB di kriteria pertama,True,Food
+opentable,0.3,123,θ = 0: semua prediksi diterima,True,
+opentable,0.3,2024,invarian mean,True,
+opentable,0.3,2024,invarian mean_bulat,True,
+opentable,0.3,2024,invarian nb,True,
+opentable,0.3,2024,invarian rnb,True,
+opentable,0.3,2024,urutan RNB = CSV corr Fase 2,True,Food > Service > Value > Ambience | Food > Service > Value > Ambience
+opentable,0.3,2024,rho RNB = CSV corr Fase 2,True,
+opentable,0.3,2024,NB = RNB di kriteria pertama,True,Food
+opentable,0.3,2024,θ = 0: semua prediksi diterima,True,
+opentable,0.3,2026,invarian mean,True,
+opentable,0.3,2026,invarian mean_bulat,True,
+opentable,0.3,2026,invarian nb,True,
+opentable,0.3,2026,invarian rnb,True,
+opentable,0.3,2026,urutan RNB = CSV corr Fase 2,True,Food > Value > Service > Ambience | Food > Value > Service > Ambience
+opentable,0.3,2026,rho RNB = CSV corr Fase 2,True,
+opentable,0.3,2026,NB = RNB di kriteria pertama,True,Food
+opentable,0.3,2026,θ = 0: semua prediksi diterima,True,
+opentable,0.5,42,invarian mean,True,
+opentable,0.5,42,invarian mean_bulat,True,
+opentable,0.5,42,invarian nb,True,
+opentable,0.5,42,invarian rnb,True,
+opentable,0.5,42,urutan RNB = CSV corr Fase 2,True,Food > Service > Value > Ambience | Food > Service > Value > Ambience
+opentable,0.5,42,rho RNB = CSV corr Fase 2,True,
+opentable,0.5,42,NB = RNB di kriteria pertama,True,Food
+opentable,0.5,42,θ = 0: semua prediksi diterima,True,
+opentable,0.5,7,invarian mean,True,
+opentable,0.5,7,invarian mean_bulat,True,
+opentable,0.5,7,invarian nb,True,
+opentable,0.5,7,invarian rnb,True,
+opentable,0.5,7,urutan RNB = CSV corr Fase 2,True,Food > Service > Value > Ambience | Food > Service > Value > Ambience
+opentable,0.5,7,rho RNB = CSV corr Fase 2,True,
+opentable,0.5,7,NB = RNB di kriteria pertama,True,Food
+opentable,0.5,7,θ = 0: semua prediksi diterima,True,
+opentable,0.5,123,invarian mean,True,
+opentable,0.5,123,invarian mean_bulat,True,
+opentable,0.5,123,invarian nb,True,
+opentable,0.5,123,invarian rnb,True,
+opentable,0.5,123,urutan RNB = CSV corr Fase 2,True,Food > Value > Service > Ambience | Food > Value > Service > Ambience
+opentable,0.5,123,rho RNB = CSV corr Fase 2,True,
+opentable,0.5,123,NB = RNB di kriteria pertama,True,Food
+opentable,0.5,123,θ = 0: semua prediksi diterima,True,
+opentable,0.5,2024,invarian mean,True,
+opentable,0.5,2024,invarian mean_bulat,True,
+opentable,0.5,2024,invarian nb,True,
+opentable,0.5,2024,invarian rnb,True,
+opentable,0.5,2024,urutan RNB = CSV corr Fase 2,True,Food > Service > Value > Ambience | Food > Service > Value > Ambience
+opentable,0.5,2024,rho RNB = CSV corr Fase 2,True,
+opentable,0.5,2024,NB = RNB di kriteria pertama,True,Food
+opentable,0.5,2024,θ = 0: semua prediksi diterima,True,
+opentable,0.5,2026,invarian mean,True,
+opentable,0.5,2026,invarian mean_bulat,True,
+opentable,0.5,2026,invarian nb,True,
+opentable,0.5,2026,invarian rnb,True,
+opentable,0.5,2026,urutan RNB = CSV corr Fase 2,True,Food > Value > Service > Ambience | Food > Value > Service > Ambience
+opentable,0.5,2026,rho RNB = CSV corr Fase 2,True,
+opentable,0.5,2026,NB = RNB di kriteria pertama,True,Food
+opentable,0.5,2026,θ = 0: semua prediksi diterima,True,
+itmrec,0.1,42,invarian mean,True,
+itmrec,0.1,42,invarian mean_bulat,True,
+itmrec,0.1,42,invarian nb,True,
+itmrec,0.1,42,invarian rnb,True,
+itmrec,0.1,42,urutan RNB = CSV corr Fase 2,True,App > Data > Ease | App > Data > Ease
+itmrec,0.1,42,rho RNB = CSV corr Fase 2,True,
+itmrec,0.1,42,NB = RNB di kriteria pertama,True,App
+itmrec,0.1,42,θ = 0: semua prediksi diterima,True,
+itmrec,0.1,7,invarian mean,True,
+itmrec,0.1,7,invarian mean_bulat,True,
+itmrec,0.1,7,invarian nb,True,
+itmrec,0.1,7,invarian rnb,True,
+itmrec,0.1,7,urutan RNB = CSV corr Fase 2,True,App > Data > Ease | App > Data > Ease
+itmrec,0.1,7,rho RNB = CSV corr Fase 2,True,
+itmrec,0.1,7,NB = RNB di kriteria pertama,True,App
+itmrec,0.1,7,θ = 0: semua prediksi diterima,True,
+itmrec,0.1,123,invarian mean,True,
+itmrec,0.1,123,invarian mean_bulat,True,
+itmrec,0.1,123,invarian nb,True,
+itmrec,0.1,123,invarian rnb,True,
+itmrec,0.1,123,urutan RNB = CSV corr Fase 2,True,App > Data > Ease | App > Data > Ease
+itmrec,0.1,123,rho RNB = CSV corr Fase 2,True,
+itmrec,0.1,123,NB = RNB di kriteria pertama,True,App
+itmrec,0.1,123,θ = 0: semua prediksi diterima,True,
+itmrec,0.1,2024,invarian mean,True,
+itmrec,0.1,2024,invarian mean_bulat,True,
+itmrec,0.1,2024,invarian nb,True,
+itmrec,0.1,2024,invarian rnb,True,
+itmrec,0.1,2024,urutan RNB = CSV corr Fase 2,True,App > Data > Ease | App > Data > Ease
+itmrec,0.1,2024,rho RNB = CSV corr Fase 2,True,
+itmrec,0.1,2024,NB = RNB di kriteria pertama,True,App
+itmrec,0.1,2024,θ = 0: semua prediksi diterima,True,
+itmrec,0.1,2026,invarian mean,True,
+itmrec,0.1,2026,invarian mean_bulat,True,
+itmrec,0.1,2026,invarian nb,True,
+itmrec,0.1,2026,invarian rnb,True,
+itmrec,0.1,2026,urutan RNB = CSV corr Fase 2,True,App > Data > Ease | App > Data > Ease
+itmrec,0.1,2026,rho RNB = CSV corr Fase 2,True,
+itmrec,0.1,2026,NB = RNB di kriteria pertama,True,App
+itmrec,0.1,2026,θ = 0: semua prediksi diterima,True,
+itmrec,0.3,42,invarian mean,True,
+itmrec,0.3,42,invarian mean_bulat,True,
+itmrec,0.3,42,invarian nb,True,
+itmrec,0.3,42,invarian rnb,True,
+itmrec,0.3,42,urutan RNB = CSV corr Fase 2,True,App > Data > Ease | App > Data > Ease
+itmrec,0.3,42,rho RNB = CSV corr Fase 2,True,
+itmrec,0.3,42,NB = RNB di kriteria pertama,True,App
+itmrec,0.3,42,θ = 0: semua prediksi diterima,True,
+itmrec,0.3,7,invarian mean,True,
+itmrec,0.3,7,invarian mean_bulat,True,
+itmrec,0.3,7,invarian nb,True,
+itmrec,0.3,7,invarian rnb,True,
+itmrec,0.3,7,urutan RNB = CSV corr Fase 2,True,App > Data > Ease | App > Data > Ease
+itmrec,0.3,7,rho RNB = CSV corr Fase 2,True,
+itmrec,0.3,7,NB = RNB di kriteria pertama,True,App
+itmrec,0.3,7,θ = 0: semua prediksi diterima,True,
+itmrec,0.3,123,invarian mean,True,
+itmrec,0.3,123,invarian mean_bulat,True,
+itmrec,0.3,123,invarian nb,True,
+itmrec,0.3,123,invarian rnb,True,
+itmrec,0.3,123,urutan RNB = CSV corr Fase 2,True,App > Data > Ease | App > Data > Ease
+itmrec,0.3,123,rho RNB = CSV corr Fase 2,True,
+itmrec,0.3,123,NB = RNB di kriteria pertama,True,App
+itmrec,0.3,123,θ = 0: semua prediksi diterima,True,
+itmrec,0.3,2024,invarian mean,True,
+itmrec,0.3,2024,invarian mean_bulat,True,
+itmrec,0.3,2024,invarian nb,True,
+itmrec,0.3,2024,invarian rnb,True,
+itmrec,0.3,2024,urutan RNB = CSV corr Fase 2,True,App > Data > Ease | App > Data > Ease
+itmrec,0.3,2024,rho RNB = CSV corr Fase 2,True,
+itmrec,0.3,2024,NB = RNB di kriteria pertama,True,App
+itmrec,0.3,2024,θ = 0: semua prediksi diterima,True,
+itmrec,0.3,2026,invarian mean,True,
+itmrec,0.3,2026,invarian mean_bulat,True,
+itmrec,0.3,2026,invarian nb,True,
+itmrec,0.3,2026,invarian rnb,True,
+itmrec,0.3,2026,urutan RNB = CSV corr Fase 2,True,App > Data > Ease | App > Data > Ease
+itmrec,0.3,2026,rho RNB = CSV corr Fase 2,True,
+itmrec,0.3,2026,NB = RNB di kriteria pertama,True,App
+itmrec,0.3,2026,θ = 0: semua prediksi diterima,True,
+itmrec,0.5,42,invarian mean,True,
+itmrec,0.5,42,invarian mean_bulat,True,
+itmrec,0.5,42,invarian nb,True,
+itmrec,0.5,42,invarian rnb,True,
+itmrec,0.5,42,urutan RNB = CSV corr Fase 2,True,App > Data > Ease | App > Data > Ease
+itmrec,0.5,42,rho RNB = CSV corr Fase 2,True,
+itmrec,0.5,42,NB = RNB di kriteria pertama,True,App
+itmrec,0.5,42,θ = 0: semua prediksi diterima,True,
+itmrec,0.5,7,invarian mean,True,
+itmrec,0.5,7,invarian mean_bulat,True,
+itmrec,0.5,7,invarian nb,True,
+itmrec,0.5,7,invarian rnb,True,
+itmrec,0.5,7,urutan RNB = CSV corr Fase 2,True,App > Data > Ease | App > Data > Ease
+itmrec,0.5,7,rho RNB = CSV corr Fase 2,True,
+itmrec,0.5,7,NB = RNB di kriteria pertama,True,App
+itmrec,0.5,7,θ = 0: semua prediksi diterima,True,
+itmrec,0.5,123,invarian mean,True,
+itmrec,0.5,123,invarian mean_bulat,True,
+itmrec,0.5,123,invarian nb,True,
+itmrec,0.5,123,invarian rnb,True,
+itmrec,0.5,123,urutan RNB = CSV corr Fase 2,True,App > Data > Ease | App > Data > Ease
+itmrec,0.5,123,rho RNB = CSV corr Fase 2,True,
+itmrec,0.5,123,NB = RNB di kriteria pertama,True,App
+itmrec,0.5,123,θ = 0: semua prediksi diterima,True,
+itmrec,0.5,2024,invarian mean,True,
+itmrec,0.5,2024,invarian mean_bulat,True,
+itmrec,0.5,2024,invarian nb,True,
+itmrec,0.5,2024,invarian rnb,True,
+itmrec,0.5,2024,urutan RNB = CSV corr Fase 2,True,App > Data > Ease | App > Data > Ease
+itmrec,0.5,2024,rho RNB = CSV corr Fase 2,True,
+itmrec,0.5,2024,NB = RNB di kriteria pertama,True,App
+itmrec,0.5,2024,θ = 0: semua prediksi diterima,True,
+itmrec,0.5,2026,invarian mean,True,
+itmrec,0.5,2026,invarian mean_bulat,True,
+itmrec,0.5,2026,invarian nb,True,
+itmrec,0.5,2026,invarian rnb,True,
+itmrec,0.5,2026,urutan RNB = CSV corr Fase 2,True,App > Data > Ease | App > Data > Ease
+itmrec,0.5,2026,rho RNB = CSV corr Fase 2,True,
+itmrec,0.5,2026,NB = RNB di kriteria pertama,True,App
+itmrec,0.5,2026,θ = 0: semua prediksi diterima,True,

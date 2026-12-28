@@ -1,0 +1,247 @@
+{
+  "meta": {
+    "dataset": "itmrec",
+    "p_miss": 0.3,
+    "seed": 123,
+    "config": "IMP_none",
+    "spec": {
+      "imputation": "none",
+      "aggregation": "mean"
+    },
+    "stage": "test",
+    "criteria": [
+      "App",
+      "Data",
+      "Ease"
+    ],
+    "created": "2026-12-14T14:04:43",
+    "source": "model tersimpan (simpan-model), tanpa training ulang",
+    "model_file": "itmrec_p30_seed123_IMP_none_model.joblib",
+    "model_created": "2026-12-14T14:03:39",
+    "val_run": "itmrec_p30_seed123_IMP_none_val",
+    "versions": {
+      "python": "3.13.16",
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "scikit-surprise": "1.1.5"
+    },
+    "model_versions": {
+      "python": "3.13.16",
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "scikit-surprise": "1.1.5"
+    },
+    "rnb_settings": {
+      "alpha": 1.0,
+      "theta_grid": [
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9
+      ],
+      "fallback": "nb",
+      "order_rule": "corr_overall"
+    },
+    "rsvd_settings": {
+      "n_epochs": 20,
+      "biased": true,
+      "grid": {
+        "n_factors": [
+          20,
+          50,
+          100
+        ],
+        "lr_all": [
+          0.005,
+          0.01
+        ],
+        "reg_all": [
+          0.02,
+          0.05,
+          0.1
+        ]
+      }
+    },
+    "rf_settings": null
+  },
+  "criteria_order": null,
+  "order_scores": null,
+  "theta": null,
+  "theta_table": null,
+  "rsvd": {
+    "best_params": {
+      "App": {
+        "lr_all": 0.01,
+        "n_factors": 50,
+        "reg_all": 0.1
+      },
+      "Data": {
+        "lr_all": 0.01,
+        "n_factors": 50,
+        "reg_all": 0.1
+      },
+      "Ease": {
+        "lr_all": 0.01,
+        "n_factors": 20,
+        "reg_all": 0.1
+      }
+    },
+    "tuning": null
+  },
+  "rf": null,
+  "metrics": {
+    "imputation": {},
+    "criteria": {
+      "val": {
+        "App": {
+          "mae": 1.0032883604967229
+        },
+        "Data": {
+          "mae": 0.9291315326851033
+        },
+        "Ease": {
+          "mae": 0.8181175295752572
+        }
+      },
+      "test": {
+        "App": {
+          "mae": 0.9511650293302226,
+          "mae_known": 0.953354857023213,
+          "mae_unknown": 0.4277962107055672
+        },
+        "Data": {
+          "mae": 0.9180719960835195,
+          "mae_known": 0.9194226068505263,
+          "mae_unknown": 0.5952760227689047
+        },
+        "Ease": {
+          "mae": 0.8237115921101652,
+          "mae_known": 0.8252242865151085,
+          "mae_unknown": 0.462177629328729
+        },
+        "_share_unknown_pairs": 0.004166666666666667
+      }
+    },
+    "overall": {
+      "val": {
+        "mae": 1.1692066512472965,
+        "mae_class": 1.152990264255911,
+        "macro_f1": 0.12455826075509147,
+        "confusion_matrix": [
+          [
+            0,
+            14,
+            72,
+            13,
+            0
+          ],
+          [
+            0,
+            6,
+            105,
+            36,
+            0
+          ],
+          [
+            0,
+            4,
+            43,
+            28,
+            1
+          ],
+          [
+            0,
+            6,
+            97,
+            80,
+            1
+          ],
+          [
+            0,
+            5,
+            91,
+            114,
+            3
+          ]
+        ],
+        "labels": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "binary_macro_f1_t3": 0.6201741861793261,
+        "binary_macro_f1_kelas_t3": 0.46702571689576367,
+        "binary_macro_f1_t4": 0.3945803055237631,
+        "binary_macro_f1_kelas_t4": 0.6131593003719567
+      },
+      "test": {
+        "mae": 1.1835285645099076,
+        "mae_class": 1.1625,
+        "macro_f1": 0.1244942396313364,
+        "confusion_matrix": [
+          [
+            0,
+            12,
+            66,
+            22,
+            0
+          ],
+          [
+            0,
+            7,
+            112,
+            28,
+            0
+          ],
+          [
+            0,
+            1,
+            45,
+            29,
+            1
+          ],
+          [
+            0,
+            5,
+            104,
+            75,
+            0
+          ],
+          [
+            0,
+            3,
+            97,
+            110,
+            3
+          ]
+        ],
+        "labels": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "binary_macro_f1_t3": 0.6498181818181819,
+        "binary_macro_f1_kelas_t3": 0.4673741708934842,
+        "binary_macro_f1_t4": 0.3819826030535899,
+        "binary_macro_f1_kelas_t4": 0.5962551540140675
+      }
+    }
+  },
+  "timings": {
+    "imputation_tuning_s": 3.00002284348011e-07,
+    "imputation_fit_s": 0.00022190000163391232,
+    "rsvd_s": 1.2163653000025079,
+    "aggregation_s": 8.260001777671278e-05,
+    "total_s": 1.2602480000059586,
+    "test_eval_s": 0.042567299999063835
+  }
+}

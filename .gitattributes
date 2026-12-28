@@ -1,0 +1,3 @@
+# File ground truth: akhir baris dikunci LF supaya sha256 di docs/dataset.md
+# tetap sama di checkout mana pun (autocrlf=true di Windows akan mengubahnya ke CRLF).
+data/processed/*.csv text eol=lf

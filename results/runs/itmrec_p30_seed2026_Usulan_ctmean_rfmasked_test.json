@@ -1,0 +1,395 @@
+{
+  "meta": {
+    "dataset": "itmrec",
+    "p_miss": 0.3,
+    "seed": 2026,
+    "config": "Usulan_ctmean_rfmasked",
+    "spec": {
+      "imputation": "rnb_ct",
+      "aggregation": "rf",
+      "rnb": {
+        "fallback": "mean_rounded"
+      },
+      "rf": {
+        "train_features": "masked"
+      }
+    },
+    "stage": "test",
+    "criteria": [
+      "App",
+      "Data",
+      "Ease"
+    ],
+    "created": "2026-12-12T11:50:22",
+    "source": "model tersimpan (simpan-model), tanpa training ulang",
+    "model_file": "itmrec_p30_seed2026_Usulan_ctmean_rfmasked_model.joblib",
+    "model_created": "2026-12-11T20:25:40",
+    "val_run": "itmrec_p30_seed2026_Usulan_ctmean_rfmasked_val",
+    "versions": {
+      "python": "3.13.16",
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "scikit-surprise": "1.1.5"
+    },
+    "model_versions": {
+      "python": "3.13.16",
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "scikit-surprise": "1.1.5"
+    },
+    "rnb_settings": {
+      "alpha": 1.0,
+      "theta_grid": [
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9
+      ],
+      "fallback": "mean_rounded",
+      "order_rule": "corr_overall"
+    },
+    "rsvd_settings": {
+      "n_epochs": 20,
+      "biased": true,
+      "grid": {
+        "n_factors": [
+          20,
+          50,
+          100
+        ],
+        "lr_all": [
+          0.005,
+          0.01
+        ],
+        "reg_all": [
+          0.02,
+          0.05,
+          0.1
+        ]
+      }
+    },
+    "rf_settings": {
+      "selection_metric": "macro_f1",
+      "train_features": "masked",
+      "round_inputs": false,
+      "oof_folds": 5,
+      "n_jobs": -1,
+      "grid": {
+        "n_estimators": [
+          50,
+          100,
+          200
+        ],
+        "max_depth": [
+          10,
+          20,
+          null
+        ],
+        "min_samples_split": [
+          2,
+          5,
+          10
+        ],
+        "class_weight": [
+          null
+        ]
+      }
+    }
+  },
+  "criteria_order": [
+    "App",
+    "Data",
+    "Ease"
+  ],
+  "order_scores": {
+    "App": 0.7905539028755049,
+    "Data": 0.7052332374515408,
+    "Ease": 0.5423493134224349
+  },
+  "theta": 0.7,
+  "theta_table": null,
+  "rsvd": {
+    "best_params": {
+      "App": {
+        "lr_all": 0.005,
+        "n_factors": 50,
+        "reg_all": 0.02
+      },
+      "Data": {
+        "lr_all": 0.01,
+        "n_factors": 50,
+        "reg_all": 0.1
+      },
+      "Ease": {
+        "lr_all": 0.01,
+        "n_factors": 20,
+        "reg_all": 0.05
+      }
+    },
+    "tuning": null
+  },
+  "rf": {
+    "best_params": {
+      "class_weight": null,
+      "max_depth": 20,
+      "min_samples_split": 2,
+      "n_estimators": 50
+    },
+    "train_features": "masked",
+    "round_inputs": false
+  },
+  "metrics": {
+    "imputation": {
+      "val": {
+        "mae": 0.8838612368024132,
+        "n_cells": 663,
+        "per_criterion": {
+          "App": 1.1225490196078431,
+          "Data": 0.7925311203319502,
+          "Ease": 0.7614678899082569
+        },
+        "by_position": {
+          "1": {
+            "criterion": "App",
+            "mae": 1.1225490196078431,
+            "n": 204
+          },
+          "2": {
+            "criterion": "Data",
+            "mae": 0.7925311203319502,
+            "n": 241
+          },
+          "3": {
+            "criterion": "Ease",
+            "mae": 0.7614678899082569,
+            "n": 218
+          }
+        },
+        "acceptance": {
+          "App": {
+            "accept_rate": 0.0,
+            "mae_accepted": null,
+            "mae_fallback": 1.1225490196078431,
+            "n_accepted": 0,
+            "n_fallback": 204
+          },
+          "Data": {
+            "accept_rate": 0.36929460580912865,
+            "mae_accepted": 0.42696629213483145,
+            "mae_fallback": 1.006578947368421,
+            "n_accepted": 89,
+            "n_fallback": 152
+          },
+          "Ease": {
+            "accept_rate": 0.3394495412844037,
+            "mae_accepted": 0.6081081081081081,
+            "mae_fallback": 0.8402777777777778,
+            "n_accepted": 74,
+            "n_fallback": 144
+          }
+        }
+      },
+      "test": {
+        "mae": 0.8695652173913043,
+        "n_cells": 667,
+        "per_criterion": {
+          "App": 1.1333333333333333,
+          "Data": 0.7244444444444444,
+          "Ease": 0.7465437788018433
+        },
+        "by_position": {
+          "1": {
+            "criterion": "App",
+            "mae": 1.1333333333333333,
+            "n": 225
+          },
+          "2": {
+            "criterion": "Data",
+            "mae": 0.7244444444444444,
+            "n": 225
+          },
+          "3": {
+            "criterion": "Ease",
+            "mae": 0.7465437788018433,
+            "n": 217
+          }
+        },
+        "acceptance": {
+          "App": {
+            "accept_rate": 0.0,
+            "mae_accepted": null,
+            "mae_fallback": 1.1333333333333333,
+            "n_accepted": 0,
+            "n_fallback": 225
+          },
+          "Data": {
+            "accept_rate": 0.28444444444444444,
+            "mae_accepted": 0.296875,
+            "mae_fallback": 0.8944099378881988,
+            "n_accepted": 64,
+            "n_fallback": 161
+          },
+          "Ease": {
+            "accept_rate": 0.30414746543778803,
+            "mae_accepted": 0.5606060606060606,
+            "mae_fallback": 0.8278145695364238,
+            "n_accepted": 66,
+            "n_fallback": 151
+          }
+        }
+      }
+    },
+    "criteria": {
+      "val": {
+        "App": {
+          "mae": 1.0099216261221688
+        },
+        "Data": {
+          "mae": 0.9346753531251437
+        },
+        "Ease": {
+          "mae": 0.8404850646329828
+        }
+      },
+      "test": {
+        "App": {
+          "mae": 1.0294001084531041,
+          "mae_known": 1.0294001084531041,
+          "mae_unknown": null
+        },
+        "Data": {
+          "mae": 0.9659874143939782,
+          "mae_known": 0.9659874143939782,
+          "mae_unknown": null
+        },
+        "Ease": {
+          "mae": 0.8519666215177568,
+          "mae_known": 0.8519666215177568,
+          "mae_unknown": null
+        },
+        "_share_unknown_pairs": 0.0
+      }
+    },
+    "overall": {
+      "val": {
+        "mae": 1.17663421418637,
+        "mae_class": 1.17663421418637,
+        "macro_f1": 0.16236248499843986,
+        "confusion_matrix": [
+          [
+            1,
+            31,
+            47,
+            19,
+            1
+          ],
+          [
+            0,
+            28,
+            80,
+            37,
+            2
+          ],
+          [
+            0,
+            12,
+            32,
+            31,
+            1
+          ],
+          [
+            0,
+            24,
+            72,
+            86,
+            2
+          ],
+          [
+            0,
+            25,
+            75,
+            108,
+            5
+          ]
+        ],
+        "labels": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "binary_macro_f1_t3": 0.5481749466362386,
+        "binary_macro_f1_kelas_t3": 0.5481749466362386,
+        "binary_macro_f1_t4": 0.6001383557370156,
+        "binary_macro_f1_kelas_t4": 0.6001383557370156
+      },
+      "test": {
+        "mae": 1.1611111111111112,
+        "mae_class": 1.1611111111111112,
+        "macro_f1": 0.15886468987861985,
+        "confusion_matrix": [
+          [
+            2,
+            31,
+            48,
+            18,
+            1
+          ],
+          [
+            3,
+            21,
+            87,
+            34,
+            2
+          ],
+          [
+            0,
+            11,
+            28,
+            36,
+            1
+          ],
+          [
+            0,
+            20,
+            66,
+            98,
+            0
+          ],
+          [
+            2,
+            23,
+            71,
+            113,
+            4
+          ]
+        ],
+        "labels": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "binary_macro_f1_t3": 0.5444444444444445,
+        "binary_macro_f1_kelas_t3": 0.5444444444444445,
+        "binary_macro_f1_t4": 0.6192564229249011,
+        "binary_macro_f1_kelas_t4": 0.6192564229249011
+      }
+    }
+  },
+  "timings": {
+    "imputation_tuning_s": 0.11880419999943115,
+    "imputation_fit_s": 0.01671100000021397,
+    "rsvd_s": 1.3971574999995937,
+    "aggregation_s": 6.651952200001688,
+    "total_s": 8.208384099998511,
+    "test_eval_s": 0.2553263000008883
+  }
+}

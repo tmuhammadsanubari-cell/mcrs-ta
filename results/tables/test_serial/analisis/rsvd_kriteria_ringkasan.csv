@@ -1,0 +1,43 @@
+dataset,kriteria,imputasi,p,mae
+itmrec,App,RNB,0.1,0.9577436339437961
+itmrec,App,RNB,0.3,0.9590395772289352
+itmrec,App,RNB,0.5,0.9612384273096499
+itmrec,App,Tanpa imputasi,0.1,0.9573378791142501
+itmrec,App,Tanpa imputasi,0.3,0.9630736350093061
+itmrec,App,Tanpa imputasi,0.5,0.9718395686400692
+itmrec,Data,RNB,0.1,0.9045432649358309
+itmrec,Data,RNB,0.3,0.9100455210721634
+itmrec,Data,RNB,0.5,0.9173806010795704
+itmrec,Data,Tanpa imputasi,0.1,0.9085162996221239
+itmrec,Data,Tanpa imputasi,0.3,0.9214849433517223
+itmrec,Data,Tanpa imputasi,0.5,0.929441733842291
+itmrec,Ease,RNB,0.1,0.8185431201044663
+itmrec,Ease,RNB,0.3,0.8246171411277132
+itmrec,Ease,RNB,0.5,0.8450520096359538
+itmrec,Ease,Tanpa imputasi,0.1,0.8157346007806046
+itmrec,Ease,Tanpa imputasi,0.3,0.8246457931471867
+itmrec,Ease,Tanpa imputasi,0.5,0.8425453791508051
+opentable,Ambience,RNB + CT + NB,0.1,0.6818140127298518
+opentable,Ambience,RNB + CT + NB,0.3,0.6793342031230993
+opentable,Ambience,RNB + CT + NB,0.5,0.6787365505183817
+opentable,Ambience,Tanpa imputasi,0.1,0.6870955373384174
+opentable,Ambience,Tanpa imputasi,0.3,0.6909587600972289
+opentable,Ambience,Tanpa imputasi,0.5,0.6973456020656843
+opentable,Food,RNB + CT + NB,0.1,0.6826424934557175
+opentable,Food,RNB + CT + NB,0.3,0.6875374582719214
+opentable,Food,RNB + CT + NB,0.5,0.6921874270072623
+opentable,Food,Tanpa imputasi,0.1,0.6789771758048343
+opentable,Food,Tanpa imputasi,0.3,0.6813341262443501
+opentable,Food,Tanpa imputasi,0.5,0.6870583962405625
+opentable,Service,RNB + CT + NB,0.1,0.7624013360871964
+opentable,Service,RNB + CT + NB,0.3,0.7627955643582283
+opentable,Service,RNB + CT + NB,0.5,0.7654267783691934
+opentable,Service,Tanpa imputasi,0.1,0.7614148824028195
+opentable,Service,Tanpa imputasi,0.3,0.7671646862573192
+opentable,Service,Tanpa imputasi,0.5,0.773667342159511
+opentable,Value,RNB + CT + NB,0.1,0.7643971383168389
+opentable,Value,RNB + CT + NB,0.3,0.7611182822904266
+opentable,Value,RNB + CT + NB,0.5,0.7593049506668739
+opentable,Value,Tanpa imputasi,0.1,0.769182456223519
+opentable,Value,Tanpa imputasi,0.3,0.7706761900579617
+opentable,Value,Tanpa imputasi,0.5,0.7768979477622006
